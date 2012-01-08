@@ -1,3 +1,7 @@
-Welcome to the msysgit wiki!
+= Note! ==
+
+Help to convert the [https://git.wiki.kernel.org/articles/m/s/y/Category~MSysGit_ed62.html cached pages from the Git Wiki] is much appreciated!
+
+= Welcome to the msysgit wiki =
 
 How to [[InstallMSysGit|install the MSysGit development environment]].
