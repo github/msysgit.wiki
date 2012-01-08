@@ -2,6 +2,6 @@
 
 Help to convert the [https://git.wiki.kernel.org/articles/m/s/y/Category~MSysGit_ed62.html cached pages from the Git Wiki] is much appreciated! ''(Hint: to create a new Wiki page, direct your browser to https://github.com/msysgit/msysgit/wiki/&lt;PutPageTitleHere&gt;.)''
 
-= Welcome to the msysgit wiki =
+= Welcome to the MSysGit wiki =
 
 How to [[InstallMSysGit|install the MSysGit development environment]].
