@@ -1,4 +1,4 @@
-= Git-Cheetah =
+== Git-Cheetah ==
 
 TortoiseCVS (and later TortoiseSVN) set the scene for convenient source code management on Windows. Not to be left behind, git has the beginnings of a clone, called git-cheetah.
 
@@ -6,7 +6,7 @@ TortoiseCVS (and later TortoiseSVN) set the scene for convenient source code man
 
 This page is about setting up git-cheetah as a submodule of msysGit and working with it on other platforms such as Linux (Gnome) and Mac OS X see the section '''Git-Cheetah on other Platforms'''.
 
-= How to compile/install it in msysGit =
+== How to compile/install it in msysGit ==
 
 The easiest way is to install msysGit-netinstall, then
 
@@ -14,7 +14,7 @@ The easiest way is to install msysGit-netinstall, then
 * then check out the devel branch: <tt>git checkout -t origin/devel </tt>
 * and then update the git-cheetah submodule: <tt>git submodule update --init src/git-cheetah </tt>
 
-Then you should "make install-user" in <tt>/src/git-cheetah/<your_platform></tt> to build and register git-cheetah.
+Then you should "make install-user" in <tt>/src/git-cheetah/&lt;your_platform&gt;</tt> to build and register git-cheetah.
 
 If you want to get the bleeding edge of development (which picked up some speed again thanks to Kirill & Christian), do this:
 
@@ -23,7 +23,7 @@ If you want to get the bleeding edge of development (which picked up some speed 
 
 and to keep up-to-date, just git pull in that directory.
 
-= Cherry Picking =
+== Cherry Picking ==
 
 By default, your local git-cheetah repo is (and should) be tracking http://repo.or.cz/w/git-cheetah.git. However, it may also be helpful to cherry-pick from Kirill's work. Here's a recipe to grab "foo" from his fork:
 
@@ -38,12 +38,12 @@ Now you can choose to cherry-pick it:
 
 Of course, this recipe works for any remote repo, not just Kirill's fork on repo.or.cz.
 
-= Git-Cheetah on other Platforms (Nautilus, Finder) =
+== Git-Cheetah on other Platforms (Nautilus, Finder) ==
 
 We are currently working on support for Nautilus and Mac OS X.
 
 On [http://www.hvoigt.net/dev/nautilus-extensions-tutor.html] you can find a short tutorial and some resources about developing Nautilus (The Gnome Filemanager) Extensions in C.
 
-= In Summary =
+== In Summary ==
 
 It would be really awesome if you just scratched your itches, and submit patches back to git-cheetah! 
