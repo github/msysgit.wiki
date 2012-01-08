@@ -1,0 +1,3 @@
+Welcome to the msysgit wiki!
+
+How to [[InstallMSysGit|install the MSysGit development environment]].
