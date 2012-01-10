@@ -1,0 +1,19 @@
+<!-- #summary An occasional status update blog -->
+
+= MSysGitHerald =
+
+This is the place to find occasional project news. Individual MSysGitHerald updates are listed below.
+
+* [[MSysGitHerald11|MSysGitHerald11]]
+* [[MSysGitHerald10|MSysGitHerald10]]
+* [[MSysGitHerald9|MSysGitHerald9]]
+* [[MSysGitHerald8|MSysGitHerald8]]
+* [[MSysGitHerald7|MSysGitHerald7]]
+* [[MSysGitHerald6|MSysGitHerald6]]
+* [[MSysGitHerald5|MSysGitHerald5]]
+* [[MSysGitHerald4|MSysGitHerald4]]
+* [[MSysGitHerald3|MSysGitHerald3]]
+* [[MSysGitHerald2|MSysGitHerald2]]
+* [[MSysGitHerald1|MSysGitHerald1]]
+
+[[Category:MSysGit]]
