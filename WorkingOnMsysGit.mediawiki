@@ -6,38 +6,35 @@ git so that you know it works.
 Once you have run the netinstaller you will have a properly
 initialized tree with git installed in it:
 
-<pre><nowiki>
-msysGit
- +- bin installed binaries: msys,perl,tcl,openssl,svn,ssh.
- git binaries are installed from the build.
- +- cmd non-msys git and gitk commands (cmd prompt scripts)
- +- doc msys and git documentation
- +- git
- +- html submodule: clone of git documentation repository
- +- etc msys configuration files
- +- git submodule: clone of the standard git repository
- +- lib
- - Git.pm git perl package - installed by build
- +- engines openssl plugins
- +- perl5 perl library files
- +- libexec
- +- git-core installed git runtime (built from /git)
- +- mingw mingw-gcc installation
- +- share
- +- git-gui built
- +- gitk built
- +- git-core built
- +- msysGitSources.mediawiki msysGit installation scripts
- +- resources icons and license
- +- vim
- +- WinGit installer scripts and release notes
- +- 7-Zip 7zip stuff
- +- InnoSetup Installer runtime stuff
- +- src
- +- git-cheetah submodule: clone of git-cheetah source repository
- +- rt msys patches
- +- ssl openssl configuation files
-</nowiki></pre>
+*msysGit
+** bin installed binaries: msys,perl,tcl,openssl,svn,ssh. git binaries are installed from the build.
+** cmd non-msys git and gitk commands (cmd prompt scripts)
+** doc msys and git documentation
+** git
+** html submodule: clone of git documentation repository
+** etc msys configuration files
+** git submodule: clone of the standard git repository
+** lib
+*** Git.pm git perl package - installed by build
+*** engines openssl plugins
+*** perl5 perl library files
+** libexec
+*** git-core installed git runtime (built from /git)
+** mingw mingw-gcc installation
+** share
+*** git-gui built
+*** gitk built
+*** git-core built
+*** msysGitSources msysGit installation scripts
+*** resources icons and license
+*** vim
+*** WinGit installer scripts and release notes
+*** 7-Zip 7zip stuff
+*** InnoSetup Installer runtime stuff
+** src
+*** git-cheetah submodule: clone of git-cheetah source repository
+*** rt msys patches
+*** ssl openssl configuation files
 
 First, note that the top level (msysGit) is a git repository, i.e. bin, cmd, doc, mingw, etc. are all git controlled. This repository will need to be pulled from time to time; there are two remotes (origin and mob) which are discussed below.
 
