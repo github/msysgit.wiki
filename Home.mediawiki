@@ -16,7 +16,7 @@ More information:
 
 == How to get help ==
 
-Please note that there are not enough contributors to the msysGit project to offer commercial-grade support; if you do not have the means to fix your problems (possibly with valuable advice from the [mailto:msysgit@googlegroups.com msysGit mailing list]), or to entice people who can fix them, it is unlikely that your problem will be solved.
+Please note that there are not enough contributors to the msysGit project to offer commercial-grade support; if you do not have the means to fix your problems (possibly with valuable advice from the msysgit@googlegroups.com), or to entice people who can fix them, it is unlikely that your problem will be solved.
 
 See also the [[GetHelp|GetHelp]] page on our Wiki.
 
@@ -34,7 +34,7 @@ If you made some changes to msysGit, you can contribute them back by [https://gi
 
 === Where to discuss issues ===
 
-If you want to report a bug in Git itself, git-svn or git-gui (non-Windows-specific), please send a mail to [mailto:git@vger.kernel.org git@vger.kernel.org].
+If you want to report a bug in Git itself, git-svn or git-gui (non-Windows-specific), please send a mail to git@vger.kernel.org.
 
 If you want to report a bug in Git for Windows (Windows-specific), or in msysGit (also Windows-specific), send a message to msysgit@googlegroups.com (but be prepared that you might be asked to do your share of work to resolve the issues).
 
