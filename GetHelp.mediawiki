@@ -4,6 +4,5 @@ If you need help, there are several ways:
 * The [http://vger.kernel.org/vger-lists.html#git Git mailing list] for Git questions in general (i.e. not Windows-specific questions).
 * The [irc://irc.freenode.net/git Git IRC channel #git on freenode]
 * [http://www.google.com Google]. No, really, you can type some appropriate keywords into Google (such as an error message) and more often than not, you get the answer without embarrassing yourself by having to ask publically ;-)
-* The [http://code.google.com/p/msysgit/issues/list issue tracker]
 
 Do <u>not</u> ask your questions in a random blog that is unlikely to be found by someone who knows the answer. (People still do...)
