@@ -15,5 +15,3 @@ This is the place to find occasional project news. Individual MSysGitHerald upda
 * [[MSysGitHerald3|MSysGitHerald3]]
 * [[MSysGitHerald2|MSysGitHerald2]]
 * [[MSysGitHerald1|MSysGitHerald1]]
-
-[[Category:MSysGit]]
