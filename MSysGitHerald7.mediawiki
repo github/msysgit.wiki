@@ -194,4 +194,3 @@ things, and now it seems that Kirill will finally get it somewhere.
 To make git-cheetah even more visible, it will soon become a submodule 
 (that you do not need to check out, if you do not want to) of 
 msysgit.git. 
-[[Category:MSysGit]]

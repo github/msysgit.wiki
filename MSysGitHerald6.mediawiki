@@ -224,4 +224,3 @@ annoying restrictions (such as no proper multi-line selections, no
 back). But with the work we did to recompile Perl for MSys, it should 
 become easier to tackle Rxvt. Or maybe we'll just include Xming 
 instead, a very small and lean rootless X11 server for MinGW. 
-[[Category:MSysGit]]

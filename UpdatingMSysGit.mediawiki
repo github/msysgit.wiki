@@ -118,4 +118,3 @@ The same principle as for the branches of the Git submodule applies to the branc
 As Git Cheetah is much more experimental than Git itself, its development is done directly on the ''master'' branch.
 
 Please see [[GitCheetah|GitCheetah]] for details.
-[[Category:MSysGit]]

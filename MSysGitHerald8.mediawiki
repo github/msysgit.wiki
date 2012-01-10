@@ -293,4 +293,3 @@ platform dependent parts out into their own source files.
 
 So my dream about a git-cheetah for Dolphin, Konqueror and Finder has 
 actually a chance to become reality soon! 
-[[Category:MSysGit]]

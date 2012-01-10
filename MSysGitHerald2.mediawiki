@@ -214,4 +214,3 @@ think "well, I might be able to do a small thing, just to prove that
 bastard wrong": follow the above link, read the mail (you can even just
 randomly jump around, and only read parts of it), pick a target, and say so
 on the msysGit mailing list (msysgit@googlegroups.com).
-[[Category:MSysGit]]

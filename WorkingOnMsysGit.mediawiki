@@ -120,5 +120,3 @@ When developing msysGit or Git for Windows, often you want to give testers an in
 <pre><nowiki>
 $ /share/WinGit/release.sh
 </nowiki></pre>
-
-[[Category:MSysGit]]

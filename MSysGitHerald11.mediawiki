@@ -256,4 +256,3 @@ nature of every OSS project, I think for the sake of clarity for the
 users and to combine features and developing efforts, several projects 
 should merge. For example, I doubt that we need something in the order 
 of five different Git Windows Explorer shell extensions. 
-[[Category:MSysGit]]

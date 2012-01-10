@@ -11,5 +11,3 @@ Msys comes with an Rxvt (a terminal window which is resizable, has a scrollback 
 So while Rxvt is arguably nicer than cmd, it is not recommended at this time to use it.
 
 The good news is that you can fetch via git:// protocol, and using msys.bat -- which uses the default Windows command line window -- you can use the ssh protocol.
-
-[[Category:MSysGit]]

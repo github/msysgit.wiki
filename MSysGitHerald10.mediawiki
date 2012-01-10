@@ -273,4 +273,3 @@ is playing the lead role.
 I'd like to see the Windows version being as good as the 
 <code>*</code>nix-versions. Also, I don't think we should settle for less than 
 world domination. Giant lazers on the moon? I can't see why not. 
-[[Category:MSysGit]]

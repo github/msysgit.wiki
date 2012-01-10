@@ -8,4 +8,3 @@
 = Misc =
 
 * [http://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt The true story of UTF-8]
-[[Category:MSysGit]]

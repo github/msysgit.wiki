@@ -62,4 +62,3 @@ Unable to initialize SMTP properly. Is there something wrong with your config?
 at C:\msysgit/libexec/git-core/git-send-email line 929, <FIN> line 4.
 </nowiki></pre>
 This error is caused by <code>git send-email</code> when it's trying to send the e-mail directly, and not through ESMTP. This can be caused either by lacking git-config, or by your git installation not being up to date.
-[[Category:MSysGit]]

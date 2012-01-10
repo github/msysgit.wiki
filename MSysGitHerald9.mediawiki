@@ -516,4 +516,3 @@ not-so-peaceful SCM is offering free beer. Oh, and I could imagine
 that the party will be ''big'' in the evening, as it is the 20th 
 anniversary of the reunification. In the party-town of Germany, things 
 will probably be anything except boring. 
-[[Category:MSysGit]]

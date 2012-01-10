@@ -152,4 +152,3 @@ but it would also involve changing existing setups, and we're close to
 700 downloads for WinGit, and double that for msysGit.
 
 This issue is not resolved yet.
-[[Category:MSysGit]]

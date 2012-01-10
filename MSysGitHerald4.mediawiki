@@ -302,5 +302,3 @@ from time to time.
 
 The next big turn was the kick off of the msysGit project... the rest
 is history.
-
-[[Category:MSysGit]]

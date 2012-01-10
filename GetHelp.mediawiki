@@ -11,4 +11,3 @@ If you need help, there are several ways:
 Do <u>not</u> ask your questions in a blog that might, or might not, be found by someone who knows the answer. That should go without saying, but there are still people who think that it is a wonderful idea to leave questions at a location guaranteed not to be frequented by people who know the answers.
 
 Oh, and certainly do <u>not</u> post questions as comments to the Wiki. Post comments about the content of a certain Wiki pages, that is fine. Suggestions how to enhance the contents are especially welcome. But no questions about Git or requests for assistance, please.
-[[Category:MSysGit]]

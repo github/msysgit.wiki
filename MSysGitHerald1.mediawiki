@@ -103,5 +103,3 @@ be nice in the 1.5.3.* timeframe.
 That post contains a long list of pretty well contained tasks. However, 
 as of time of writing, no volunteer (except for the assiduous-as-ever 
 Johannes Sixt) stepped up to tackle any of the tasks.
-
-[[Category:MSysGit]]
