@@ -1,5 +1,3 @@
-<!-- #summary How to send patches with git send-email on Windows. -->
-
 = Introduction =
 When submitting patches to git and/or msysgit, the preferred method is to inline the patch into an e-mail to the mailing list. This can be done through the send-email tool that comes with git.
 

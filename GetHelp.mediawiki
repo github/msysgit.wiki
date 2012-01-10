@@ -1,5 +1,3 @@
-<!-- #summary How to get help -->
-
 If you need help, there are several ways:
 
 * The [http://groups.google.com/group/msysgit msysGit mailing list]. This is the recommended place for questions about Git for Windows (i.e. Windows-specific questions).

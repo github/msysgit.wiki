@@ -1,5 +1,3 @@
-<!-- #summary An occasional status update blog -->
-
 = MSysGitHerald =
 
 This is the place to find occasional project news. Individual MSysGitHerald updates are listed below.

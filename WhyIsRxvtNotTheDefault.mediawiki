@@ -1,5 +1,3 @@
-<!-- #summary Explain why rxvt is not the default shell -->
-
 Msys comes with an Rxvt (a terminal window which is resizable, has a scrollback that you can trigger by Shift+!PageUp, and text is easily selectable and pastable) which you can start by clicking on msys-rxvt.bat in the bin/ folder. However, with Rxvt, these issues are most apparent:
 
 * pushing via ssh is not working right now, it seems,

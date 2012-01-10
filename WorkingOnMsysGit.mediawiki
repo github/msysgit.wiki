@@ -1,5 +1,3 @@
-<!-- #summary Working on msysGit -->
-
 = Beginning to work with msysGit =
 
 Installation of the basic development environment is done using a handy installer [http://code.google.com/p/msysgit/downloads/list msysGit-netinstall] that will construct the necessary msys tree for you can clone some repositories and even does a build of

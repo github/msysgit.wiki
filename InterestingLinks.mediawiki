@@ -1,5 +1,3 @@
-<!-- #summary Some links that are loosely related to this project. -->
-
 = Git =
 
 * [http://www.git-scm.com the Git home page]

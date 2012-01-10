@@ -1,5 +1,3 @@
-<!-- #summary How to update msysGit. -->
-
 = Introduction =
 
 Together with Git for Windows, the build environment ''msysGit'' advances, too. If you want to stay on top of those developments, just use Git itself.
