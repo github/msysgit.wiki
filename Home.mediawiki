@@ -1,5 +1,4 @@
-<!-- #labels Featured -->
-=Git on Windows http://msysgit.googlecode.com/files/msysgitlogo.png=
+=Git on Windows =
 
 [http://git.or.cz Git] is a powerful Source Code Management tool, which was created out of the need to replace BitKeeper -- quickly! -- with something else for the Linux kernel development.
 
@@ -31,19 +30,12 @@ For example, [[WhyIsRxvtNotTheDefault|WhyIsRxvtNotTheDefault]].
 
 In most cases, you can work around bugs in msysGit by using cygwin on the same repository. Yes, that works, except that the index will be dirty all the time, since Cygwin and MinGW have different ideas about the stat data.
 
-If you made some changes to msysGit, you can contribute them back by pushing into the 'mob' branch on repo.or.cz:
-
-* git push ssh://mob@repo.or.cz/srv/git/msysgit.git master:mob
+If you made some changes to msysGit, you can contribute them back by [https://github.com/msysgit/msysgit/fork_select forking msysGit.git] or [https://github.com/msysgit/git/fork_select 4msysgit.git] on GitHub.
 
 === Where to discuss issues ===
 
 If you want to report a bug in Git itself, git-svn or git-gui (non-Windows-specific), please send a mail to [mailto:git@vger.kernel.org git@vger.kernel.org].
 
-If you want to report a bug in Git for Windows (Windows-specific), or in msysGit (also Windows-specific), you can add an issue in our [http://code.google.com/p/msysgit/issues/list issue tracker].
+If you want to report a bug in Git for Windows (Windows-specific), or in msysGit (also Windows-specific), send a message to msysgit@googlegroups.com (but be prepared that you might be asked to do your share of work to resolve the issues).
 
-If you are not reporting a bug, but want to enhance Git, or have some usability question, please send a message to [mailto:msysgit@googlegroups.com our mailing list], but be aware that posts by non-members, as well as the first post of new members, are moderated. If your question is not Windows-specific, you might want to send it to the [mailto:git@vger.kernel.org Git mailing list] instead (or at least in addition to the msysGit mailing list).
-
-== How not to participate ==
-
-So you do not want to help? Then there is nothing to see here, please move along.
-[[Category:MSysGit]]
+If you are not reporting a bug, but want to enhance Git, or have some usability question, please send a message to msysgit@googlegroups.com, but be aware that posts by non-members, as well as the first post of new members, are moderated. If your question is not Windows-specific, you might want to send it to git@vger.kernel.org instead (or at least in addition to the msysGit mailing list).
