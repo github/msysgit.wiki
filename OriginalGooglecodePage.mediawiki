@@ -1,0 +1,42 @@
+=Git for Windows http://msysgit.googlecode.com/files/msysgitlogo.png=
+
+[http://git.or.cz Git] is a powerful distributed Source Code Management tool.
+
+If you just want to use Git to do your version control in Windows, you will need to download [http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git Git for Windows]. There's both an installable and a portable version available. *Note:* Git for Windows is a project run by volunteers, so if you want it to improve, *volunteer*!
+
+If you want to download and install the complete source code (including C compiler) to start hacking on Git for Windows itself, you will need to install the full development system which is called [http://code.google.com/p/msysgit/downloads/list?can=3&q=hack+on+Git msysGit]. Please read [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit] to get detailed information.
+
+All featured downloads are also linked from the sidebar on the left.
+
+More information:
+
+ * How to [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit] or [https://github.com/msysgit/msysgit/wiki/UpdatingMSysGit update msysGit]
+ * [https://github.com/msysgit/msysgit/wiki/GitCheetah Git-Cheetah]
+ * The archives of the [https://github.com/msysgit/msysgit/wiki/MSysGitHerald msysGit Herald]
+
+== How to get help ==
+
+First, [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit]. No worry, this is easier than you think. Downloading and executing it will give you a working development environment and compile Git automatically!
+
+Please note that there are not enough contributors to the msysGit project to offer commercial-grade support; if you do not have the means to fix your problems (possibly with valuable advice from the [mailto:msysgit@googlegroups.com msysGit mailing list]), or to entice people who can fix them, it is unlikely that your problem gets solved.
+
+See also the [https://github.com/msysgit/msysgit/wiki/GetHelp GetHelp] page on our Wiki.
+
+== How to participate ==
+
+First, [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit]. No worry, this is easier than you think. Downloading and executing it will give you a working development environment and compile Git automatically!
+
+Testing and reporting bugs is a big help however you *MUST* do your research. If the solution to your problem can be Googled easily, well, it can be Googled easily. Check the mailing list. When you raise a bug you are expected to be available to provide further information and to followup with testing. If you simply raise a bug and then vanish, you will simply have wasted time and are unlikely to get help. If you really want to ensure something is fixed then provide a patch or push to the 'mob' branch as below.
+
+If you made some changes to our development evironment, you can contribute them back by forking on [https://github.com/msysgit/msysgit GitHub].
+
+If instead, you made changes to Git for Windows (i.e. in the directory /git/ in the development environment), you can contribute them back by forking our [https://github.com/msysgit/git git repository on GitHub].
+
+=== Where to discuss issues ===
+
+If you want to report a bug in Git itself, git-svn or git-gui (non-Windows-specific), please send a mail to [mailto:git@vger.kernel.org git@vger.kernel.org].
+
+If you want to report a bug in Git for Windows (Windows-specific), or in msysGit (also Windows-specific), please send a message to [mailto:msysgit@googlegroups.com our mailing list], but be aware that posts by non-members, as well as the first post of new members, are moderated.  And please be prepared to put a considerable effort into solving the issue if you want others to put in the same amount of effort.
+
+If your question is not Windows-specific, you might want to send it to the [mailto:git@vger.kernel.org Git mailing list] instead (or at least in addition to the msysGit mailing list).
+
