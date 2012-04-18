@@ -1,0 +1,1 @@
+There is no documents for migrating from old ANSI encoding page to new UTF8 encoding.
