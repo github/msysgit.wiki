@@ -112,3 +112,5 @@ Git config files with non-ASCII content need to be converted to UTF-8, for examp
 === Migrating the entire history (experimental) ===
 
 The <tt>recodetree history</tt> command can be used to convert the entire history of the repository (requires iconv.exe). Beware that rewriting history changes all the object hashes in the repository, which has quite severe implications on other users if the repository is published (see "RECOVERING FROM UPSTREAM REBASE" in git help rebase). The <tt>recodetree history</tt> script currently does not convert config files such as .gitattributes / .gitignore / .gitmodules.
+
+by [[Karsten Blees | https://github.com/kblees]]
