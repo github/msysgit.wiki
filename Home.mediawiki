@@ -10,6 +10,7 @@ Historically, Git on Windows was only [http://git.kernel.org/?p=git/git.git;a=su
 More information:
 
 * [[Frequently Asked Questions]]
+* [[Known issues]]
 * [[InstallMSysGit|InstallMSysGit]] or [[UpdatingMSysGit|UpdatingMSysGit]]
 * [[GitCheetah|GitCheetah]]
 * [[FuturePlans|FuturePlans]]
