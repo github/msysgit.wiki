@@ -26,17 +26,19 @@ If you installed using the fullinstaller many directories will be empty - you wi
  /share/msysGit/initialize.sh 
 
 This will initialize a git repository in /.git, and update your complete msysGit to the current version.
-# How to restart msysGit
+= How to restart msysGit =
 
 So you installed msysGit, but closed the window, and cannot find a way to restart it? No need to fear, just execute "msys.bat" in the directory you installed to.
 
 To make it more convenient, you can install a QuickLaunch shortcut with "/share/msysGit/add-shortcut.tcl".
-How to remake the installer
+
+= How to remake the installer =
 
 # Inside MSys, run the script like this: "/share/msysGit-fullinstall/release.sh VERSION"
 # The result will be in your home directory. 
 
 See also /share/WinGit/HowToRelease.txt
-# How to keep up-to-date
+
+= How to keep up-to-date =
 
 Please refer to [[UpdatingMSysGit]]. 
