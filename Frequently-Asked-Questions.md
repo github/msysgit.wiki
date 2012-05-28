@@ -26,4 +26,4 @@ See e.g. [this thread](http://thread.gmane.org/gmane.comp.version-control.msysgi
 
 ## Git shows my non-ASCII filenames as untracked
 
-See [Karsten Blees' excellent Unicode documentation](https://github.com/kblees/git/wiki)
+See [Git for Windows Unicode support documentation](https://github.com/msysgit/msysgit/wiki/Git-for-Windows-Unicode-Support)
