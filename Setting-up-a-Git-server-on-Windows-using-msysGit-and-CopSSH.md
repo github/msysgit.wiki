@@ -1,4 +1,3 @@
-
 ### You will need:
 
 * CopSSH 3.0.3 (the last free version)
@@ -10,9 +9,7 @@
 2. Open up a bash prompt and run the following commands (these hard links are necessary, because CopSSH 3.0.3 appears to have an issue with symbolic links):
 
         cd /bin
-
         ln -f ../libexec/git-core/git-upload-pack.exe git-upload-pack.exe
-
         ln -f git.exe git-receive-pack.exe
 
 3. Install CopSSH
