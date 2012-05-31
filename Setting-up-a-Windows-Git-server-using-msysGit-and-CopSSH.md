@@ -10,9 +10,11 @@
 1. Install msysGit, selecting the "Run Git and included Unix tools from the Windows Command Prompt" when prompted.
 2. Open up a bash prompt and run the following commands (these hard links are necessary, because CopSSH 3.0.3 appears to have an issue with symbolic links):
 
-     cd /bin
-     ln -f ../libexec/git-core/git-upload-pack.exe git-upload-pack.exe
-     ln -f git.exe git-receive-pack.exe
+        cd /bin
+
+        ln -f ../libexec/git-core/git-upload-pack.exe git-upload-pack.exe
+
+        ln -f git.exe git-receive-pack.exe
 
 3. Install CopSSH
 4. Right-click "Computer" in the start menu and select "Manage".  Select "Local Users and Groups" and proceed to create Windows users for all git users.  It is not required, but I recommend you give them passwords.
