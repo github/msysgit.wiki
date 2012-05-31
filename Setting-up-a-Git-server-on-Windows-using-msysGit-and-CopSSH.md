@@ -13,7 +13,7 @@
         ln -f git.exe git-receive-pack.exe
 
 3. Install CopSSH
-4. Right-click "Computer" in the start menu and select "Manage".  Select "Local Users and Groups" and proceed to create Windows users for all git users.  It is not required, but I recommend you give them passwords.
+4. Right-click "Computer" in the start menu and select "Manage".  Select "Local Users and Groups" and proceed to create Windows users for all Git users.  It is not required, but I recommend you give them passwords.
 5. Activate all the Windows users under the CopSSH "01. Activate a User" option.  Untick the "Create link to user's real home directory" option when doing so.  Create new public and private keys if you don't have keys already.
 6. If you already have private and public keys, copy them to the ...Program Files\ICW\home\{username} folder and call them {username}.key and {username}.key.pub.  Also copy the public key to ...ICW\home\{username}\.ssh\ and rename it to "authorized_keys".
 7. Create your Git repositories (git init --bare ...) and make sure that you grant appropriate access rights to the repository folders for all users created in step 4.  (If a user does not have write access to the repository folder then an attempt to push to the repository will fail.)
