@@ -1,4 +1,4 @@
-## These are step by step instructions for setting up a Windows Git server using msysGit and CopSSH.
+## These are step by step instructions for setting up a Git server on Windows using msysGit and CopSSH.
 
 ### You will need:
 
