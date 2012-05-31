@@ -3,7 +3,7 @@
 ### You will need:
 
 * CopSSH 3.0.3 (the last free version)
-* MsysGit 1.7.10 (or later)
+* msysGit 1.7.10 (or later)
 
 ### On the server:
 
