@@ -80,17 +80,17 @@ that are in use, such as <code>msys-1.0.dll</code> (which is needed by the shell
 can quit all msysGit windows, start a Git Bash and fix up things if need 
 be.
 
- # install a quicklaunch icon: <code>/share/msysGit/add-shortcut.tcl QuickLaunch</code> (or whatever is your preferred method, call <code>add-shortcut.tcl -h</code> to see all options) 
- # in that shell, fetch all msysGit branches: <code>cd / && git fetch</code> 
- # Use the seperate Git installation to check out the msys branch: <code>cd / && git checkout -t origin/msys</code> 
- # BUILD: build msys-1.0.dll: <code>cd /src/rt && ./release.sh</code>. This will clone the msys repository from repo and build it.
- # The final installation of the dll will fail because its in use. But there will be an icon on you desktop to fixup things so close the current shell, launch it and reopen msysgit.
- # The source of msys will be under <code>/src/msys</code>, make your changes there and go to BUILD
- # Once you are finished commit your changes in <code>/src/msys</code> 
- # export them: <code>git format-patch -1</code> 
- # move the result into <code>/src/rt/patches/</code> (you need to adjust the number in the file name) 
- # commit that patch: <code>cd /src/rt/patches && git add . && git commit -s</code> 
- # export this commit and send it to this list for discussion.
+# install a quicklaunch icon: <code>/share/msysGit/add-shortcut.tcl QuickLaunch</code> (or whatever is your preferred method, call <code>add-shortcut.tcl -h</code> to see all options) 
+# in that shell, fetch all msysGit branches: <code>cd / && git fetch</code> 
+# Use the seperate Git installation to check out the msys branch: <code>cd / && git checkout -t origin/msys</code> 
+# BUILD: build msys-1.0.dll: <code>cd /src/rt && ./release.sh</code>. This will clone the msys repository from repo and build it.
+# The final installation of the dll will fail because its in use. But there will be an icon on you desktop to fixup things so close the current shell, launch it and reopen msysgit.
+# The source of msys will be under <code>/src/msys</code>, make your changes there and go to BUILD
+# Once you are finished commit your changes in <code>/src/msys</code> 
+# export them: <code>git format-patch -1</code> 
+# move the result into <code>/src/rt/patches/</code> (you need to adjust the number in the file name) 
+# commit that patch: <code>cd /src/rt/patches && git add . && git commit -s</code> 
+# export this commit and send it to this list for discussion.
 
 == Using the testsuite ==
 
