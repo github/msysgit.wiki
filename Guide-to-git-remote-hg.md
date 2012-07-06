@@ -33,11 +33,11 @@ This should have put "git-remote-hg" along with all the usual git binaries into 
 The result is a git repository, with which you can work as usual. But when you "git push", your changes will be sent to the upstream Mercurial repository. Conversely, a "git fetch" will retrieve new commits from the remote Mercurial repository.
 
 ## Plan and TODO
-Here are several points that should or could be improved in git-remote-hg, as well as a suggestion on how development could proceed in order to get it ready for general consumption. IMHO, top priority should be to get all changes to the git C source code into a state where upstream will accept them. Once that is accomplished, it would be much easier for end users to use git-remote-hg, even if itself is not included in upstream, as they could use the python scripts with a stock git binary. Of course even better would be to get all of it included in mainline git, but one step after the other.
+Here are several points that should or could be improved in git-remote-hg, as well as suggestions on how development could proceed in order to get it ready for general consumption. The first goal should be to get git-remote-hg into a state where upstream is willing to merge the changes (or at least central parts of them, such as the modifications to the git C code).
 
 Secondly, all features of git and of mercurial must be properly mapped back and forth. A notable missing point here are octopus commits (details on that below).
 
-Third, overall stability and error handling must be improved before this is ready for general consumption.
+Third, overall stability (although it is already quite good) and error handling should be improved.
 
 
 ### Important stuff
