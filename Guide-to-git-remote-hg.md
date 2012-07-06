@@ -8,7 +8,12 @@ Note that https://github.com/rfk/git-remote-hg is a distinct tool with the same 
 
 Using git-remote-hg currently requires using a patched version of git itself, as various changes to git (for fixing bugs and adding features) are required for git-remote-hg to work. The following steps should help get you going:
 
-1. Clone a repository containing the git-remote-hg code. For example, the msysgit master repository. Or if you just want the git-remote-hg changes, atop an otherwise stock git, try this.
+1. Clone a repository containing the git-remote-hg code. For example, the msysgit master repository, which currently represents the official repository for git-remote-hg work:
+```
+    git clone https://github.com/msysgit/git.git msysgit
+    cd msysgit
+```
+The drawback of this is that you will get also all other msysgit changes, unrelated to git-remote-hg. Hopefully, there will soon be a way to get only the remote-hg related changes. As a temporary solution, for now you could use this alternative repository (which only contains remote-hg related commits atop a stock mainline git).
 ```
     git clone https://github.com/fingolfin/git.git git-remote-hg
     cd git-remote-hg
@@ -26,7 +31,7 @@ This should have put "git-remote-hg" along with all the usual git binaries into 
 ```
     git clone hg::ssh://example.com/path/to/hg-repos
 ```
-The result is a git repository, with which you can work as usual. But when you "git push", your changes will be sent to the upstream Mercurial repository! Conversely, a "git fetch" will retrieve new commits from the remote Mercurial repository.
+The result is a git repository, with which you can work as usual. But when you "git push", your changes will be sent to the upstream Mercurial repository. Conversely, a "git fetch" will retrieve new commits from the remote Mercurial repository.
 
 ## Plan and TODO
 Here are several points that should or could be improved in git-remote-hg, as well as a suggestion on how development could proceed in order to get it ready for general consumption. IMHO, top priority should be to get all changes to the git C source code into a state where upstream will accept them. Once that is accomplished, it would be much easier for end users to use git-remote-hg, even if itself is not included in upstream, as they could use the python scripts with a stock git binary. Of course even better would be to get all of it included in mainline git, but one step after the other.
