@@ -8,7 +8,7 @@ Note that https://github.com/rfk/git-remote-hg is a distinct tool with the same 
 
 Using git-remote-hg currently requires using a patched version of git itself, as various changes to git (for fixing bugs and adding features) are required for git-remote-hg to work. The following steps should help get you going:
 
-1. Clone this repository and switch to the remote-hg branch: 
+1. Clone a repository containing the git-remote-hg code. For example, the msysgit master repository. Or if you just want the git-remote-hg changes, atop an otherwise stock git, try this.
 ```
     git clone https://github.com/fingolfin/git.git git-remote-hg
     cd git-remote-hg
