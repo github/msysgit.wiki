@@ -20,7 +20,6 @@ The drawback of this is that you will get also all other msysgit changes, unrela
     git checkout remote-hg
 ```
 2. Compile it, and install it somewhere into your PATH. This is the exact same as for a stock git, and of course requires that you install all necessary dependencies, see also [the section on install git in the git manual](http://git-scm.com/book/en/Getting-Started-Installing-Git). In addition, you need to install Mercurial, as git-remote-hg uses that.
-
 As an example, to install the custom git into /usr/local, do:
 ```
     make prefix=/usr/local all
