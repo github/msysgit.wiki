@@ -4,6 +4,8 @@ git-remote-hg is an extension (or a series of patches) for git which allows you 
 
 Note that https://github.com/rfk/git-remote-hg is a distinct tool with the same name and purpose. The main difference is while that tool is built upon hg-git, our code directly accesses the Mercurial Python API and hence is substantially faster for most operations, especially on big repositories.
 
+Two other tools which use hg-git to allow git cloning of mercurial repositories are [git-hg](https://github.com/offbytwo/git-hg) and [git-hg-again](https://github.com/abourget/git-hg-again).
+
 ## Using git-remote-hg
 
 Using git-remote-hg currently requires using a patched version of git itself, as various changes to git (for fixing bugs and adding features) are required for git-remote-hg to work. The following steps should help get you going:
