@@ -43,16 +43,18 @@ Third, overall stability (although it is already quite good) and error handling 
 ### Important stuff
 
 * A major blocker for inclusion into mainline git is the fact that remote-hg requires certain changes to "git fast-export". Details can be found in [this thread on the git mailing list](http://thread.gmane.org/gmane.comp.version-control.git/177756/).
-Unfortunately, the result of this discussion was that the change for this included in git-remote-hg in its current form was rejected by the git maintainer. There was some discussions of alternative ways to address the issue that would have a good chance of being merged. Attempting to implement such an alternative, or altering the existing code to make it acceptable for upstream, hence is an important priority.
+Unfortunately, the result of this discussion was that the change for this included in git-remote-hg in its current form was not deemed fit for inclusion in mainline git. There was some discussions of alternative ways to address the issue that would have a good chance of being merged. We should look into implementing such an alternative, or altering the existing code to make it acceptable for upstream.
 
 * Code should be added which checks the version of the mercurial libraries, and handles the result suitably. Over time, the Mercurial APIs change in sometimes non-compatible ways. So we may want to refuse to run on known bad (old) versions. In addition or alternatively, use different code depending on the version of the mercurial libs. Whatever, some checks are needed. 
 
-* add support for git octopus merges. hg doesn't support these, hence an octopus merge of n parents must be faked by (n-1) regular (two-way) merges. dscho suggests the following approach to map these to hg:
-Given a commit A with parent P_1 to P_n, we begin by create a single tree object that corresponds to the state at A. Then, we create a series of fake merge commits; the fake part is that for each of them, we use the tree of A! So, we begin with a commit A_1 that has P_1 and P_2 as parent, but already has the tree of A. Then A_2 with A_1 and P_3 are parent, etc., until we finally obtain A as a commit with parents A_{n-1} and P_n. Besides being simple, this also has the advantage that it is easy to detect this situation and convert a series of such fake merge commits back into a single octopus merge, with all parents in the right order.
+* Add support for git octopus merges. In Mercurial, commits can have at most two parents. Hence an octopus merge of n parents must be faked by (n-1) regular (two-way) merges. Specifically, this could be done this way:
+Given a commit A with parent P_1 to P_n, begin by creating a single tree object corresponding to the tree at A (i.e. the final result of the octopus merge). Then, we create a series of fake merge commits; the fake part is that for each of them, we use the tree (of A) we created in the first step. So, we begin with a commit A_1 that has P_1 and P_2 as parent, but has the tree of A. Then A_2 with A_1 and P_3 are parent and the same tree, etc., until we finally obtain A as a commit with parents A_{n-1} and P_n. Besides being simple, this also has the advantage that it is easy to detect this situation and convert a series of such fake merge commits back into a single octopus merge, with all parents in the right order.
 
 ### Interfacing with Mercurial
 
-* Cloning a test repository from bitbucket.org via https resulted in tons of warnings about certificate verification problems:
+* There should be exception handlers dealing with errors inside the mercurial code. At the very least, we could by default suppress any stack trace, as they make it hard to spot the actual error message.
+
+* Cloning a test repository https may result in tons of warnings about certificate verification problems, depending on whether web.cacerts has been setup up or not. Here is an example with a repository from bitbucket:
 ```
     $ git clone hg::https://bitbucket.org/fingolfin/foobar
     Cloning into 'foobar'...
@@ -60,19 +62,15 @@ Given a commit A with parent P_1 to P_n, we begin by create a single tree object
     warning: bitbucket.org certificate with fingerprint 24:9c:45:8b:9c:aa:ba:55:4e:01:6d:58:ff:e4:28:7d:2a:14:ae:3b not verified (check hostfingerprints or web.cacerts config setting)
     ...
 ```
-  This warning should only be shown once, and ideally, handled as similar warnings elsewhere (e.g. by prompting the user whether to reject, temporarily accept or permanently accept this cert).
+  First observation: This warning should only be shown once, and ideally, handled as similar warnings elsewhere (e.g. by prompting the user whether to reject, temporarily accept or permanently accept this cert).
 
-  Thankfully, after adding a suitable entry into the "hostfingerprints" section of .hgrc, the warnings from cloning via git also go away. But interestingly, I did not get this warning when using hg directly to clone this repository, even without the "hostfingerprints" addition.
+  Secondly, those warnings should not be there in the first place; in particular, when directly cloning the repository via the "hg" command, they do not show up. What happens here is that when running "hg, then the "web.cacerts" config value is set, but when running git-remote-hg, it is not set. Analyze why. (Extra info: When installing Mercurial via Fink on Mac OS X, then web.cacerts is set in "/sw/etc/mercurial/hgrc", but for some reason, this setting is ignored when running git-remote-hg).
 
-  Alternatively, one can set web.cacerts, see http://mercurial.selenic.com/wiki/CACertificates
-
-* Pushing to a https repository (specifically: https://bitbucket.org/fingolfin/foobar) requiring auth didn't work for me:
+* Pushing to a https repository (e.g. to https://bitbucket.org/fingolfin/foobar) requiring auth causes troubles; in particular, an uncaught exception with 40+ lines of backtrace, and this error:
 ```
     mercurial.error.Abort: http authorization required
 ```
-   (well, that plus 43 lines of backtrace ;). Another example where user interaction may be necessary. But for me the odd thing is that if I "hg clone" via this https URL and then "hg push" changes, I am not asking for authentification (I think the mercurial-keyring extension takes care of this for me).
-
-* There should be exception handlers dealing with errors inside the mercurial code. At the very least, we could by default suppress any stack trace. E.g. I just had a bad web.cacerts value set in my hgrc, and as a result, I got huuuge stack trace; but the error message at the very bottom was actually sufficient :)
+   Another example where user interaction may be necessary. Moreover, cloning the same repository via "hg clone" works. As does a subsequent "hg push", which may not even ask for auth when the mercurial-keyring extension is installed. So another potential task would be to look into what it would take to benefit from mercurial-keyring when using git-remote-hg; or alternatively, whether (and how) one might use the git-credential system to the same effect.
 
 
 === Random thoughts, observations, etc.
