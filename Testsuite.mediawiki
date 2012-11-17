@@ -5,7 +5,7 @@ From the msysGit Development environment the testsuite can be run by
  cd /git
  make test
 
-However since the testsuite takes some time on window we have a helper
+However since the testsuite takes some time on Windows we have a helper
 script where the output is easier to read. To use it you first need to
 compile git
 
