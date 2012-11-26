@@ -34,7 +34,7 @@ Second, you need to switch to the 'MSys' development environment. By default, ms
 
 To build the current Perl, all you have to do is to call ``/src/perl/release.sh``.
 
-To upgrade Perl, that file -- ``/src/perl/release.sh`` has to be modified. Unfortunately, it is usually not enough to update the version number and MD5 checksum. Typically, the build will fail after doing that, which means that patches are needed. The patches required for the current Perl version are located in ``/src/perl/patches/`` and will be applied automatically by the ``release.sh`` script.
+To upgrade Perl, that file -- ``/src/perl/release.sh`` -- has to be modified. Unfortunately, it is usually not enough to update the version number and MD5 checksum. Typically, the build will fail after doing that, which means that patches are needed. The patches required for the current Perl version are located in ``/src/perl/patches/`` and will be applied automatically by the ``release.sh`` script.
 
 The process is now to switch the directory to ``/src/perl/perl-<VERSION>/`` (which is now a Git repository in its own right) and patch the sources until ``make`` passes. Then, those changes need to be committed and to be exported to ``/src/perl/patches/`` using the command ``git format-patch -o /src/perl/patches/ -<NUMBER>`` where ``<NUMBER>`` is the number of commits on top of the initial one.
 
