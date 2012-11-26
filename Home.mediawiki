@@ -33,6 +33,8 @@ In most cases, you can work around bugs in msysGit by using cygwin on the same r
 
 If you made some changes to msysGit, you can contribute them back by [https://github.com/msysgit/msysgit/fork_select forking msysGit.git] or [https://github.com/msysgit/git/fork_select msysgit.git] on GitHub.
 
+If you want to upgrade Perl, please have a look at our [[Frequently Asked Questions#I want to upgrade Perl. How do I do that?|Frequently Asked Questions]].
+
 === Where to discuss issues ===
 
 If you want to report a bug in Git itself, git-svn or git-gui (non-Windows-specific), please send a mail to git@vger.kernel.org.
