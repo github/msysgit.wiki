@@ -15,7 +15,7 @@ Unfortunately, it also means that users of previous Git for Windows versions nee
 
 === Other Git tools ===
 
-* TortoiseGit doesn't support Unicode yet (see http://code.google.com/p/tortoisegit/issues/detail?id=101 ). However, the next release will support UTF-8 and there is a nightly build available ( http://code.google.com/p/tortoisegit/downloads/list?can=1 ).
+* TortoiseGit supports Unicode since 1.7.9 (see http://code.google.com/p/tortoisegit/issues/detail?id=101 ).
 * GitExtensions automatically detects encoding of msysgit. 
 
 == Editor ==
