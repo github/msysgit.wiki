@@ -30,6 +30,8 @@ The msmtp configuration should be located in `$HOME/msmtprc.txt` (bash) or `%USE
     
     # enable TLS
     tls on
+    # try to enable this when "Testing MSMTP" hangs
+    # tls_starttls off
     
     # set FROM address
     from username@gmail.com
@@ -61,3 +63,7 @@ Go to a git-repo, and execute the following command
     Unable to initialize SMTP properly.  Is there something wrong with your config?
     at C:\msysgit/libexec/git-core/git-send-email line 929, <FIN> line 4.
 This error is caused by git send-email when it's trying to send the e-mail directly, and not through ESMTP. This can be caused either by lacking git-config, or by your git installation not being up to date.
+
+### git-send-email/MSMTP hangs
+
+Have a look if your e-mail provider supports the STARTTLS behavior. If not, set "tls_starttls off" in the msmtp configuration.
