@@ -12,6 +12,6 @@ The good news is that you can fetch via git:// protocol, and using msys.bat -- w
 
 (You might also want to try [http://sourceforge.net/projects/console/ Console], a Windows console window enhancement. It shares a lot of Rxvt's features. --jondo)
 
-* * *
+-------------
 
 There's also Mintty (a fork of Putty), which is very reliable. http://code.google.com/p/mintty/
