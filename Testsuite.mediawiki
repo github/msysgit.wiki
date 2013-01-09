@@ -31,7 +31,7 @@ after the test failure. E.g.
 
 === Have a look at the README ===
 
-In the t/ subdirectory of git is a README with much more descriptions of
+In the t/ subdirectory of git is a [https://github.com/msysgit/git/blob/master/t/README README] with much more descriptions of
 tools.
 
 == Writing all test data on a ramdisk/drive ==
