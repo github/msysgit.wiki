@@ -1,6 +1,6 @@
 ### You will need:
 
-* CopSSH 3.1.4 (the last free version)
+* CopSSH 3.1.4 (the latest free version)
 * msysGit 1.7.10 (or later)
 
 ### On the server:
