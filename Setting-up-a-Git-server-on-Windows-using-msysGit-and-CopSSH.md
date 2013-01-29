@@ -26,3 +26,6 @@
 11. If you've generated the private key with a passphrase and you wish to remove it, run "ssh-keygen -p" in a command prompt and specify a blank new passphrase.  If you don't remove the passphrase you will be prompted for the password every time you interact with the server.
 12. If you're using TortoiseGit, remember to specify in the installer that you're using OpenSSH.
 13. To check out a repository: git clone {username}@{servername}:{repodriveletter}:/{repopath}
+
+### See Also
+Once you have your sever setup and the users enabled through CopSSH, check out the [official git docs](http://git-scm.com/book/en/Git-on-the-Server-Setting-Up-the-Server) for a more detailed explanation of actually setting up your repos on the server and then doing your initial commits from your workstation.
