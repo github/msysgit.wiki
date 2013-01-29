@@ -5,7 +5,7 @@
 
 ### On the server:
 
-1. Install msysGit, selecting the "Run Git and included Unix tools from the Windows Command Prompt" when prompted.
+1. Install msysGit, selecting the "Run Git and included Unix tools from the Windows Command Prompt" when prompted. This option will install a `bin` folder in `Program Files\git` that will be placed into your path thus taking possibly taking precedence over other tools.
 2. Open up a bash prompt and run the following commands (these hard links are necessary, because CopSSH 3.0.3 appears to have an issue with symbolic links):
 
         cd /bin
