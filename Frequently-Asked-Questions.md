@@ -47,3 +47,7 @@ See e.g. [this thread](http://thread.gmane.org/gmane.comp.version-control.msysgi
 # Git shows my non-ASCII filenames as untracked
 
 See [Git for Windows Unicode support documentation](https://github.com/msysgit/msysgit/wiki/Git-for-Windows-Unicode-Support)
+
+# How do I add a certificate to the default set of certificates used by msysgit?
+
+Append your certificate (in pem format) to /bin/curl-ca-bundle.crt.
