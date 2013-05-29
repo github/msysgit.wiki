@@ -18,6 +18,14 @@ MSys is also required to build Git, as we re-use the same Unix-type setup upstre
 
 We compile Git as a pure [MinGW](http://mingw.org/) program, though, i.e. a program without any link-dependencies on anything but standard Windows libraries. So unless you need to use any parts of Git that are still implemented only as shell or Perl scripts, you can get away with running plain git.exe.
 
+## Subversion is too old for ```git-svn``` to work properly. Can't you guys keep your software up-to-date?
+
+First of all, you're welcome. The fact that ```git-svn``` is supported on Windows at all is the result of multiple months of hard work (spent better than whining, BTW) of a few very dedicated developers you might just as well be grateful for.
+
+Now to the technical reason why Subversion support was not upgraded in a long time: It is really tricky to build. ```git-svn``` is actually a Perl program, so it uses the Perl shipped with MSys (see [this question](https://github.com/msysgit/msysgit/wiki/_preview#what-is-this-msys-thing-in-msysgit) for details). As ```git-svn``` is a Perl program, the Subversion binding used by ```git-svn``` is actually a Perl extension. It is not trivial to compile that extension on Windows (due to its lack of POSIX support and due to the lack of so many tools Unix developers take for granted), and so far nobody has successfully completed a Subversion upgrade.
+
+So: what is the solution? Ideally, someone who needs it badly enough to tackle the upgrade of Subversion, contributing the work back to the ```msysGit``` project. This is Open Source, after all, therefore everybody is welcome to work on it. You could even offer money for somebody else to do it for you. One thing is almost certainly not going to work, however: whining and trying to bully volunteers who do not need Subversion integration to fix your problem; that only will accomplish only one thing: to make you look bad.
+
 ## The 'Perl' version you ship is awfully old!
 
 That is true. It is not particularly easy to upgrade it, either.
