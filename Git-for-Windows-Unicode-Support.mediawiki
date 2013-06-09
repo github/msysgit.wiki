@@ -74,9 +74,9 @@ The <tt>recodetree check</tt> command scans the entire history of a git reposito
 
 The simplest way to convert old repositories is by keeping an old Git for Windows version around (e.g. installed in C:\git1.7.9):
 
-# With the old Git for Windows version: Check out a completely clean state of the working copy (so <tt>git status</tt> reports nothing, not even untracked files): <pre>/c/git1.7.9/bin/git clean -f & /c/git1.7.9/bin/git reset --hard</pre>
+# With the old Git for Windows version: Check out a completely clean state of the working copy (so <tt>git status</tt> reports nothing, not even untracked files): <pre>/c/git1.7.9/bin/git clean -f && /c/git1.7.9/bin/git reset --hard</pre>
 # With the new Git for Windows version: <tt>git status</tt> with the new version should now report non-ASCII file names as untracked (with correct file names), and in most cases also as deleted (with mangled file names).
-# Replace file names in the staging area with the current state of the working copy: <pre>git rm -rf --cached \* & git add --all</pre>
+# Replace file names in the staging area with the current state of the working copy: <pre>git rm -rf --cached \* && git add --all</pre>
 # <tt>git status</tt> should now report all non-ASCII file names as renamed only.
 # Commit the changes: <pre>git commit -m "UTF-8 conversion"</pre>
 # Repeat for every branch of interest
@@ -87,10 +87,10 @@ The simplest way to convert old repositories is by keeping an old Git for Window
 
 This requires renaming all non-ASCII file names manually.
 
-# Check out a clean state of the working copy: <pre>git clean -f & git reset --hard</pre>
+# Check out a clean state of the working copy: <pre>git clean -f && git reset --hard</pre>
 # <tt>git status</tt> will report non-ASCII file names as untracked (mostly with mangled names).
 # Fix the mangled file names in the working copy manually.
-# Replace file names in the staging area with the current state of the working copy: <pre>git rm -rf --cached \* & git add --all</pre>
+# Replace file names in the staging area with the current state of the working copy: <pre>git rm -rf --cached \* && git add --all</pre>
 # <tt>git status</tt> should now report all non-ASCII file names as renamed only.
 # Commit the changes: <pre>git commit -m "UTF-8 conversion"</pre>
 # Repeat for every branch of interest
@@ -100,7 +100,7 @@ This requires renaming all non-ASCII file names manually.
 This requires iconv.exe on the path.
 
 # Replace file names in the staging area with the transcoded names of the HEAD commit: <pre>recodetree head</pre>
-# Reset the working copy to the state of the staging area: <pre>git clean -f & git checkout-index -af</pre>
+# Reset the working copy to the state of the staging area: <pre>git clean -f && git checkout-index -af</pre>
 # <tt>git status</tt> should now report all non-ASCII file names as renamed only.
 # Commit the changes: <pre>git commit -m "UTF-8 conversion"</pre>
 # Repeat for every branch of interest
