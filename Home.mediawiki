@@ -17,6 +17,7 @@ More information:
 
 * [[Frequently Asked Questions]]
 * [[InstallMSysGit|InstallMSysGit]] or [[UpdatingMSysGit|UpdatingMSysGit]]
+* [[How-To-Use-Eclipse-For-Coding-MsysGit|How To Use Eclipse For Coding MsysGit]]
 * [[GitCheetah|GitCheetah]]
 * [[FuturePlans|FuturePlans]]
 * [[MSysGitHerald|MSysGitHerald]]
