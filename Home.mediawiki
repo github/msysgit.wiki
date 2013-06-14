@@ -7,9 +7,11 @@ In the meantime it has evolved to be one of the best SCMs around.
 
 Historically, Git on Windows was only [http://git.kernel.org/?p=git/git.git;a=summary officially] supported using Cygwin. To help make a native Windows version, this project was started, based on the [http://repo.or.cz/w/git/mingw.git mingw fork].
 
-To make the 'soup' of project names more clear, we say like this:
-* MsysGit
-
+To make the milky 'soup' of project names more clear, we say like this:
+* msysGit - is the name of this project, a build environment for Git for Windows, which releases the  official binaries
+* MinGW - is a minimalist development environment for native Microsoft Windows applications.
+* MSYS - is a Bourne Shell command line interpreter system, is used by MinGW (and others), was forked _in the past_ from Cygwin
+* Cygwin - a Linux like environment, which was used in the past to build Git for Windows, nowadays has no relation to msysGit
 
 More information:
 
