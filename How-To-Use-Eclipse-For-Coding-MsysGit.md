@@ -55,7 +55,7 @@ Open the debug configuration dialog via the run menu and create a new C/C++ Appl
    * Set: Recplace native environment with specific environment
    * **Side note**: We're not 100% sure, why the environment has to be replaced, but it worked very well this way :-)
    * **Side note**: These settings are specific to Windows platform. They may have to be adjusted on different platforms.
-   * [[https://raw.github.com/hypoport/msysgit/master/doc/howto/code_msysgit_in_eclipse/debug_configuration_gdb.png]]
+   * [[https://raw.github.com/hypoport/msysgit/master/doc/howto/code_msysgit_in_eclipse/debug_configuration_environment.png]]
 * Debugger
    * We're using the separate MinGW debugger, because it's more up to date.
    * GDB Debugger: C:\MinGW\bin\gdb.exe
