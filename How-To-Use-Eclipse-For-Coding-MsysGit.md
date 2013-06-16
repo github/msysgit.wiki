@@ -16,7 +16,7 @@ As it turns out, with a little knowledge about Eclipse, we've found everything s
 #### Install required tools
 1. Of course, first you need to setup msysGit
    * I've used the net installer
-   * See [[InstallMSysGit]]
+   * See [InstallMSysGit](https://github.com/msysgit/msysgit/wiki/InstallMSysGit)
 1. Download Eclipse C/C++ (current version Juno, 4.2 SR2)
    * unzip it somewhere (c:\program files\eclipse)
    * install Java JRE (current version 1.7) - a JRE is sufficient, but installing a JDK is highly recommended
