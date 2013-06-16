@@ -2,6 +2,7 @@ Sure, there are many ways to get started coding on msysGit.
 While participating a 24h-hackathon, we've discovered a smart way
 to code on msysGit under Windows, by using Eclipse.
 
+
 #### Goals
 * using an IDE - not only a text editor
 * code syntax highlighting (sophisticated and able to recognize scopes)
@@ -13,7 +14,9 @@ to code on msysGit under Windows, by using Eclipse.
 
 As it turns out, with a little knowledge about Eclipse, we've found everything solved by using Eclipse and a separate MinGW installation. The setup is pretty fast and can be done in less than one hour. If you know other Languages and IDEs, you may miss some features, but this setup solved our needs. Some aspects/goals are not yet solved (wasn't our focus) - so consider this as a starting point ;-)
 
+
 #### Install required tools
+
 1. Of course, first you need to setup msysGit
    * I've used the net installer
    * See [InstallMSysGit](https://github.com/msysgit/msysgit/wiki/InstallMSysGit)
@@ -25,7 +28,9 @@ As it turns out, with a little knowledge about Eclipse, we've found everything s
    * install it; for example C:\MinGW (recommended)
    * This is optional, but I recommend it because of newer gdb (debugger) version
 
+
 #### Setup Eclipse Workspace
+
 * Run eclipse and use a separate workspace folder, which is _NOT_ the msysgit installation folder
 * create a new project
    * use the wizard to create a new C Proejct (simple C Project only)
@@ -39,6 +44,16 @@ As it turns out, with a little knowledge about Eclipse, we've found everything s
    * [[https://raw.github.com/hypoport/msysgit/master/doc/howto/code_msysgit_in_eclipse/create_linked_folder_to_msysgit.png]]
 
 At this point, you're able to navigate and edit the sources.
+
+
+#### Fine-tune Project Preferences
+
+* Enable PE Windows binary parser in debug configurations
+   * Open: Project Preferences -> C/C++ Build -> Settings -> Binary Parser
+   * Enable: PE Windows Parser
+   * [[https://raw.github.com/hypoport/msysgit/master/doc/howto/code_msysgit_in_eclipse/project_prefs_binary_parser.png]]
+   * **Side note**: If this option isn't enabled, you will encounter an error message when starting the debugger. Error message: "Program is not a recognized executable"
+
 
 #### Debug Launch Configuration
 For this example, we want to debug the ```git-add.exe```.
