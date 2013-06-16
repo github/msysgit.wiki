@@ -34,6 +34,8 @@ Testing and reporting bugs is already a really big help, especially when you are
 
 Once you have [[InstallMSysGit|installed msysGit]], git will be compiled and the repositories will be fetched, so you are good to go. If you want to get involved have a look at [[Finding-An-Open-Issue-That-Suits-My-Skills|finding an open issue that suits your skills]].
 
+You may want to setup Eclipse as your IDE: [[How-To-Use-Eclipse-For-Coding-MsysGit|How To Use Eclipse For Coding MsysGit]]
+
 For example, [[WhyIsRxvtNotTheDefault|WhyIsRxvtNotTheDefault]].
 
 In most cases, you can work around bugs in msysGit by using cygwin on the same repository. Yes, that works, except that the index will be dirty all the time, since Cygwin and MinGW have different ideas about the stat data.
