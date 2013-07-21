@@ -56,4 +56,4 @@ If you are not reporting a bug, but want to enhance Git, or have some usability 
 
 You can immediately browse the msysgit support code by clicking the [https://github.com/msysgit/msysgit Code] button, top left on the menu bar. 
 
-The git code itself is in a submodule shown within the file list..
+The git code itself is in a submodule shown within the file list.
