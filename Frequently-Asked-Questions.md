@@ -60,7 +60,7 @@ See [Git for Windows Unicode support documentation](https://github.com/msysgit/m
 
 Append your certificate (in pem format) to /bin/curl-ca-bundle.crt.
 
-# Why am I getting "fatal: Invalid symlink '...'. Function not supported." when init/clone'ing?
+# Why am I getting "fatal: Invalid symlink '...'. Function not supported." error when init/clone'ing?
 
 This error occurs when git clone/init commands are run inside a Windows symlink target directory root and it's because of the incompatibility between how Windows and Unix symlinks work. There are two workarounds to fix this: 
 
