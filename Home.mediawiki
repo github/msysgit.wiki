@@ -3,6 +3,8 @@ __NOTOC__
 
 [http://git.or.cz Git] is a powerful Source Code Management tool, which was created out of the need to replace BitKeeper -- quickly! -- with something else for the Linux kernel development.
 
+test
+
 In the meantime it has evolved to be one of the best SCMs around.
 
 Historically, Git on Windows was only [http://git.kernel.org/?p=git/git.git;a=summary officially] supported using Cygwin. To help make a native Windows version, this project was started, based on the [http://repo.or.cz/w/git/mingw.git mingw fork].
