@@ -4,6 +4,7 @@ We try to follow the git release schedule. When a core msysGit contributor reads
 
 In terms of commands:
 - git remote add junio https://github.com/gitster/git
+- git fetch junio
 - git checkout -b tentative
 - git branch -u junio/next
 - /share/msysgit/merging-rebase.sh junio/next
