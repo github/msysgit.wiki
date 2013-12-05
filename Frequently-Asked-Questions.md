@@ -8,7 +8,7 @@ In terms of commands:
 - git checkout -b tentative
 - git branch -u junio/next
 - /share/msysgit/merging-rebase.sh junio/next
-- Once all conflicts are reserved commit the changes
+- Once all conflicts are resolved, commit the changes
 
 We then run `/share/msysGit/run-tests.sh` (which is basically a slightly pimped up "make test" in /git/). Typically, there are one or two failures which we try to investigate, or send a message to the msysGit mailing list mentioning which tests need to be shown some love.
 
