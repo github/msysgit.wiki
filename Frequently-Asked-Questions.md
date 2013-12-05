@@ -4,7 +4,9 @@ We try to follow the git release schedule. When a core msysGit contributor reads
 
 In terms of commands:
 - git remote add junio https://github.com/gitster/git
-- /share/msysgit/merging-rebase.sh junio/next (or junio/maint-foo)
+- git checkout -b tentative
+- git branch -u junio/next
+- /share/msysgit/merging-rebase.sh junio/next
 - Once all conflicts are reserved commit the changes
 
 We then run `/share/msysGit/run-tests.sh` (which is basically a slightly pimped up "make test" in /git/). Typically, there are one or two failures which we try to investigate, or send a message to the msysGit mailing list mentioning which tests need to be shown some love.
