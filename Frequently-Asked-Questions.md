@@ -1,14 +1,21 @@
 ## How and when does msysGit get released?
 
-We try to follow the git release schedule. When a core msysGit contributor reads that there is a new release, we try to update Git for Windows to the current 'next' branch of git.git.
+We try to follow the git release schedule. When a core msysGit contributor reads that there is a new release, we try to update Git for Windows and incorporate changes from git.git.
 
-In terms of commands:
-- git remote add junio https://github.com/gitster/git
-- git fetch junio
-- git checkout -b tentative
-- git branch -u junio/next
-- /share/msysgit/merging-rebase.sh junio/next
-- Once all conflicts are resolved, commit the changes
+The procedure can be outlined as follows:
+```sh
+git remote add junio https://github.com/git/git.git
+git remote update junio origin
+git fetch junio --tags
+git checkout master
+git pull origin master
+git checkout -b tentative-foo
+git branch -u origin/master
+/share/msysgit/merging-rebase.sh foo # use --dry-run for testing
+```
+Here foo is a tag from the junio remote.
+
+Once all conflicts are resolved, commit the changes.
 
 We then run `/share/msysGit/run-tests.sh` (which is basically a slightly pimped up "make test" in /git/). Typically, there are one or two failures which we try to investigate, or send a message to the msysGit mailing list mentioning which tests need to be shown some love.
 
