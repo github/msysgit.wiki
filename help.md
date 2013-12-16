@@ -1,1 +1,0 @@
-[ 起步 - 获取帮助](Change your avatar at Gravatar.com.)
