@@ -70,7 +70,7 @@ The process is now to switch the directory to ``/src/perl/perl-<VERSION>/`` (whi
 
 For technical reasons, Git for Windows cannot create files or directories when the absolute path is longer than 260 characters.
 
-See e.g. [this thread](http://thread.gmane.org/gmane.comp.version-control.msysgit/14572)
+See [this issue](https://github.com/msysgit/git/pull/110)
 
 # Git shows my non-ASCII filenames as untracked
 
