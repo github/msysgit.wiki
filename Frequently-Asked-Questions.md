@@ -1,4 +1,4 @@
-## How and when does msysGit get released?
+# How and when does Git for Windows get released?
 
 We try to follow the git release schedule. When a core msysGit contributor reads that there is a new release, we try to update Git for Windows and incorporate changes from git.git.
 
@@ -28,6 +28,12 @@ With this config in place, running `make test` runs the git tests under the `pro
 
 Once the person starting the process (we are very loose on procedures, basically the first person having time, the others realize from "git fetch"ing that the process was started) is reasonably happy with the test suite, he or she makes the packages (using `/share/WinGit/release.sh`, `/share/WinGit/portable-release.sh`, `/share/msysGit/net/release.sh` and `/share/msysGit/full/release.sh`) and uploads them to GoogleCode and sends a message to the msysGit and the Git mailing list.
 
+# What is "msysGit", what is "Git for Windows"?
+
+*Git for Windows* is the installer that most people should download to be able to use Git on Windows.
+
+For historical reasons, the development of Git for Windows requires a development environment that resembles Unix more than Windows, and this development environment is called *msysGit*.
+
 # What is this "MSys" thing in "MSysGit"?
 
 MSys is an environment for Windows offering a Unix-type shell and a Perl interpreter. Because many parts of Git are still not builtins programmed in C, but instead shell and Perl scripts, Git for Windows needs such an environment.
@@ -38,13 +44,13 @@ MSys is also required to build Git, as we re-use the same Unix-type setup upstre
 
 We compile Git as a pure [MinGW](http://mingw.org/) program, though, i.e. a program without any link-dependencies on anything but standard Windows libraries. So unless you need to use any parts of Git that are still implemented only as shell or Perl scripts, you can get away with running plain git.exe.
 
-## Subversion is too old for ```git-svn``` to work properly. Can't you guys keep your software up-to-date?
+## Subversion is too old for `git-svn` to work properly. Can't you guys keep your software up-to-date?
 
-First of all, you're welcome. The fact that ```git-svn``` is supported on Windows at all is the result of multiple months of hard work (spent better than whining, BTW) of a few very dedicated developers you might just as well be grateful for.
+First of all, you're welcome. The fact that `git-svn` is supported on Windows at all is the result of multiple months of hard work of a few very dedicated developers you might just as well be grateful for. If more people would have kept that in mind, and offered gratitude instead of whining, it is possible the principal developer behind that effort would still be interested to work on it.
 
-Now to the technical reason why Subversion support was not upgraded in a long time: It is really tricky to build. ```git-svn``` is actually a Perl program, so it uses the Perl shipped with MSys (see [this question](https://github.com/msysgit/msysgit/wiki/Frequently-Asked-Questions#what-is-this-msys-thing-in-msysgit) for details). As ```git-svn``` is a Perl program, the Subversion binding used by ```git-svn``` is actually a Perl extension. It is not trivial to compile that extension on Windows (due to its lack of POSIX support and due to the lack of so many tools Unix developers take for granted), and so far nobody has successfully completed a Subversion upgrade.
+Now to the technical reason why Subversion support was not upgraded in a long time: It is really tricky to build. `git-svn` is actually a Perl program, so it uses the Perl shipped with MSys (see [this question](#what-is-this-msys-thing-in-msysgit) for details). As `git-svn` is a Perl program, the Subversion binding used by `git-svn` is actually a Perl extension. It is not trivial to compile that extension on Windows (due to its lack of POSIX support and due to the lack of so many tools Unix developers take for granted), and so far nobody has successfully completed a Subversion upgrade.
 
-So: what is the solution? Ideally, someone who needs it badly enough to tackle the upgrade of Subversion, contributing the work back to the ```msysGit``` project. This is Open Source, after all, therefore everybody is welcome to work on it. You could even offer money for somebody else to do it for you. One thing is almost certainly not going to work, however: whining and trying to bully volunteers who do not need Subversion integration to fix your problem; that only will accomplish only one thing: to make you look bad.
+So: what is the solution? Ideally, someone who needs it badly enough to tackle the upgrade of Subversion, contributing the work back to the `msysGit` project. This is Open Source, after all, therefore everybody is welcome to work on it. You could even offer money for somebody else to do it for you. One thing is almost certainly not going to work, however: complaining and trying to bully volunteers who do not need Subversion integration to fix your problem; that only will accomplish only two things: to make you look bad, and to make sure that our loss of interested developers is permanent.
 
 ## The 'Perl' version you ship is awfully old!
 
@@ -54,7 +60,7 @@ The reason is that we need to have an MSys version of Perl because we did not ma
 
 ## I want to upgrade Perl. How do I do that?
 
-First of all, you need a development environment. Download and install the one-stop [msysGit development environment installer](http://code.google.com/p/msysgit/downloads/list?q=net+installer). This will install the development environment and build an up-to-date Git version in it. You definitely want to install this development environment into a directory whose path does not have spaces in it. For example, ``C:\Program Files (x86)\msysGit`` is **not** a good place, while ``C:\msysGit`` **is**.
+First of all, you need a development environment. Download and install the one-stop [msysGit development environment installer](http://code.google.com/p/msysgit/downloads/list?q=net+installer). This will install the development environment and build an up-to-date Git version in it. You definitely want to install this development environment into a directory whose path does not have spaces in it. For example, ``C:\Program Files (x86)\msysGit`` is **not** a good place while ``C:\msysGit`` **is**.
 
 To be able to open the development environment quickly again, you might want to install a desktop icon using the method suggested in the default message of the command-line window which was kept open at the end of the installation procedure: ``/share/msysGit/add-shortcut.tcl desktop``.
 
@@ -78,7 +84,7 @@ See [Git for Windows Unicode support documentation](https://github.com/msysgit/m
 
 # How do I add a certificate to the default set of certificates used by msysgit?
 
-Append your certificate (in pem format) to /bin/curl-ca-bundle.crt.
+Append your certificate (in `.pem` format) to `/bin/curl-ca-bundle.crt`.
 
 # Why am I getting "fatal: Invalid symlink '...'. Function not supported." error when init/clone'ing?
 
