@@ -89,3 +89,7 @@ This error occurs when git clone/init commands are run inside a Windows symlink 
 or
 
 - Run the command one directory below the symlink target. Instead of `C:\dir2`, run it under `C:\dir2\somedir`
+
+# Why is /libexec/git-core/ so huge?
+
+This issue has [its own page](Why-Is--libexec--so-huge%3F).
