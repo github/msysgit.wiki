@@ -27,3 +27,4 @@ Git was invented to work with Linux. Over the years, it has become more and more
 
 * The Linux version of Git was designed to run on Linux file systems. Vagrant exposes msysGit's root directory as `/vagrant/` but of course it cannot make up for the Windows file system's lack of support for Unix-style file permissions nor case-sensitive file names. As a consequence, quite a few of the unit tests fail when run in-place.
 * Git cannot be built with Perl's MakeMaker using Vagrant: it tries to create files with double colons in their name (e.g. `Git::I18N.3pm`) which is not allowed on Windows file systems.
+* If msysGit was started inside a VirtualBox (e.g. to be able to test Git for Windows even on a Linux/MacOSX laptop), VirtualBox will not be able to start the virtual machine (with an error message *VERR_VMX_NO_VMX*). This is a [known problem with VirtualBox](https://www.virtualbox.org/ticket/4032).
