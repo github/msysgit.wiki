@@ -34,7 +34,7 @@ Git was invented to work with Linux. Over the years, it has become more and more
 
 ## Use `tmpfs`
 
-Linux offers a plethora of file systems optimized for different use cases. One of them is `tmpfs`, a RAM-based file system which keeps all files in virtual memory and is therefore very fast (but does not persist any of the data to disk).
+Linux offers a plethora of file systems optimized for different use cases. One of them is [`tmpfs`](https://www.kernel.org/doc/Documentation/filesystems/tmpfs.txt), a RAM-based file system which keeps all files in virtual memory and is therefore very fast (but does not persist any of the data to disk).
 
 Using such a file system can speed up Git operations quite substantially, in particular when performing disk-intensive operations, such as `git filter-branch`, `git gc` or `git svn`. It is very easy to create a `tmpfs`-backed file system:
 
