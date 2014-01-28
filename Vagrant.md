@@ -28,3 +28,18 @@ Git was invented to work with Linux. Over the years, it has become more and more
 * The Linux version of Git was designed to run on Linux file systems. Vagrant exposes msysGit's root directory as `/vagrant/` but of course it cannot make up for the Windows file system's lack of support for Unix-style file permissions nor case-sensitive file names. As a consequence, quite a few of the unit tests fail when run in-place.
 * Git cannot be built with Perl's MakeMaker using Vagrant: it tries to create files with double colons in their name (e.g. `Git::I18N.3pm`) which is not allowed on Windows file systems.
 * If msysGit was started inside a VirtualBox (e.g. to be able to test Git for Windows even on a Linux/MacOSX laptop), VirtualBox will not be able to start the virtual machine (with an error message *VERR_VMX_NO_VMX*). This is a [known problem with VirtualBox](https://www.virtualbox.org/ticket/4032).
+* `git svn` is *very* slow. Actually, `git svn` is *not* very slow. But it is if you run it inside a directory under `/vagrant/`. The reason is that Linux' superior file system performance cannot come to full play when accessing `/vagrant/` -- which really is the msysGit root directory managed by Windows. If you want to benefit from Linux' performance characteristics, you will have to perform the time-critical operations either in `/home/vagrant/` inside the virtual machine, or inside a tmpfs.
+
+# Tips & Tricks
+
+## Use `tmpfs`
+
+Linux offers a plethora of file systems optimized for different use cases. One of them is `tmpfs`, a RAM-based file system which keeps all files in virtual memory and is therefore very fast (but does not persist any of the data to disk).
+
+Using such a file system can speed up Git operations quite substantially, in particular when performing disk-intensive operations, such as `git filter-branch`, `git gc` or `git svn`. It is very easy to create a `tmpfs`-backed file system:
+
+```bash
+mkdir -p $HOME/tmp
+sudo mount -t tmpfs -o size=10G tmpfs $HOME/tmp
+cd $HOME/tmp
+```
