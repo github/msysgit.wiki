@@ -72,6 +72,12 @@ To upgrade Perl, that file -- ``/src/perl/release.sh`` -- has to be modified. Un
 
 The process is now to switch the directory to ``/src/perl/perl-<VERSION>/`` (which is now a Git repository in its own right) and patch the sources until ``make`` passes. Then, those changes need to be committed and to be exported to ``/src/perl/patches/`` using the command ``git format-patch -o /src/perl/patches/ -<NUMBER>`` where ``<NUMBER>`` is the number of commits on top of the initial one.
 
+# I want to upgrade Subversion. How do I do that?
+
+You will first have to [build Perl from scratch](#i-want-to-upgrade-perl-how-do-i-do-that) because Subversion support in Git is implemented in Perl, using the Perl/Subversion bindings. Most likely you will actually have to upgrade Perl first, something that is not for the faint of heart and would impress the Git for Windows maintainers no end.
+
+After that, you will have to adjust `/src/subversion/release.sh` to download, build and install a new Subversions version. Most likely it will be similar to Perl: it won't work out of the box, so you will have to adjust/add patches to `/src/subversion/patches/`. The `release.sh` script will have unpacked the Subversion sources into a subdirectory and initialized it as a new Git repository to facilitate working with/on the patches.
+
 # Git cannot create a file/directory with a long path
 
 For technical reasons, Git for Windows cannot create files or directories when the absolute path is longer than 260 characters.
@@ -98,4 +104,4 @@ or
 
 # Why is /libexec/git-core/ so huge?
 
-This issue has [its own page](Why-Is--libexec--so-huge%3F).
+This issue has [its own page](Why-Is--libexec--so-huge%3F). Quick summary: it is not huge. It just looks huge if you do not look closely.
