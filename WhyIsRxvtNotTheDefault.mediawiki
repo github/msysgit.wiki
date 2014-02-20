@@ -10,7 +10,9 @@ So while Rxvt is arguably nicer than cmd, it is not recommended at this time to 
 
 The good news is that you can fetch via git:// protocol, and using msys.bat -- which uses the default Windows command line window -- you can use the ssh protocol.
 
-(You might also want to try [http://sourceforge.net/projects/console/ Console], a Windows console window enhancement. It shares a lot of Rxvt's features. --jondo)
+If you use PowerShell, you can install [http://dahlbyk.github.io/posh-git posh-git] and enjoy tab-completion and Git status in the prompt. 
+
+You can also wrap the default command-line console in a more usable window like   [http://sourceforge.net/projects/console/ Console] or [cmder](http://bliker.github.io/cmder/).
 
 -------------
 
