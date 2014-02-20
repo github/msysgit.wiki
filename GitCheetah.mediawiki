@@ -8,15 +8,14 @@ This page is about setting up git-cheetah as a submodule of msysGit and working 
 
 == How to compile/install it in msysGit ==
 
-The easiest way is to install msysGit-netinstall, then
+The easiest way is to install msysGit (i.e. the development environment to develop Git for Windows) via the [net installer](http://code.google.com/p/msysgit/downloads/list?q=installer+hack+on+git), then
 
 * fetch all branches: <tt>cd / && git fetch </tt>
-* then check out the devel branch: <tt>git checkout -t origin/devel </tt>
-* and then update the git-cheetah submodule: <tt>git submodule update --init src/git-cheetah </tt>
+* then update the git-cheetah submodule: <tt>git submodule update --init src/git-cheetah </tt>
 
 Then you should "make install-user" in <tt>/src/git-cheetah/&lt;your_platform&gt;</tt> to build and register git-cheetah.
 
-If you want to get the bleeding edge of development (which picked up some speed again thanks to Kirill & Christian), do this:
+If you want to get the bleeding edge of development, do this:
 
       $ cd /src/git-cheetah
       $ git checkout -t origin/master
