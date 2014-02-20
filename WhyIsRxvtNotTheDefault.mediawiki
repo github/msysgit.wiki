@@ -12,7 +12,7 @@ The good news is that you can fetch via git:// protocol, and using msys.bat -- w
 
 If you use PowerShell, you can install [http://dahlbyk.github.io/posh-git posh-git] and enjoy tab-completion and Git status in the prompt. 
 
-You can also wrap the default command-line console in a more usable window like   [http://sourceforge.net/projects/console/ Console] or [cmder](http://bliker.github.io/cmder/).
+You can also wrap the default command-line console in a more usable window like   [http://sourceforge.net/projects/console/ Console] or [http://bliker.github.io/cmder/ cmder].
 
 -------------
 
