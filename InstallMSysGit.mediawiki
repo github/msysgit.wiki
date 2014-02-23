@@ -7,7 +7,7 @@
 It is easy to see the difference: the installers for Git have the prefix ''Git-'', the ''msysGit'' installers have the prefix ''msysGit-''. Another telltale is that the ''msysGit'' installers come in two flavors: ''fullinstall'' and ''netinstall''. Further, ''msysGit'' does not install to ''C:\Program Files'' by default. But ''msysGit'' comes with gcc, the GNU C Compiler.
 = How to install it =
 
-[http://code.google.com/p/msysgit/downloads/list Download] the net installer. Run it. It will download roughly 13MB, including [https://github.com/msysgit/git/ 4msysgit.git], our fork of [http://git.kernel.org/?p=git/git.git;a=summary git.git], and then compile Git.
+Download the [http://code.google.com/p/msysgit/downloads/list?q=installer+hack+on+git net installer]. Run it. It will download roughly 170MB, including [https://github.com/msysgit/git/ our fork] of [http://git.kernel.org/?p=git/git.git;a=summary upstream Git], and then compile & install it.
 == Further steps ==
 
 Please see [[WorkingOnMsysGit]].
