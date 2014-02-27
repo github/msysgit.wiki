@@ -74,6 +74,16 @@ To upgrade Perl, that file -- ``/src/perl/release.sh`` -- has to be modified. Un
 
 The process is now to switch the directory to ``/src/perl/perl-<VERSION>/`` (which is now a Git repository in its own right) and patch the sources until ``make`` passes. Then, those changes need to be committed and to be exported to ``/src/perl/patches/`` using the command ``git format-patch -o /src/perl/patches/ -<NUMBER>`` where ``<NUMBER>`` is the number of commits on top of the initial one.
 
+## The 'OpenSSH OpenSSL' version you ship is old!
+
+True. Just like the Perl version, this needs a little effort to make a newer version easy to apply, by a willing volunteer.
+
+For instance, see:
+https://github.com/msysgit/msysgit/issues/31 (currently closed) and then
+https://github.com/msysgit/msysgit/wiki/InstallMSysGit#how-to-install-it,
+along with a search of the msysgit Mail Archives e.g. https://groups.google.com/forum/?hl=en_US?hl%3Den#!searchin/msysgit/OpenSSH, to get the relevant background, 
+as this is just waiting for someone to get in among this task, draft a solution and issue a pull request.
+
 # I want to upgrade Subversion. How do I do that?
 
 You will first have to [build Perl from scratch](#i-want-to-upgrade-perl-how-do-i-do-that) because Subversion support in Git is implemented in Perl, using the Perl/Subversion bindings. Most likely you will actually have to upgrade Perl first, something that is not for the faint of heart and would impress the Git for Windows maintainers no end.
