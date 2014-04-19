@@ -10,4 +10,4 @@ To upgrade Perl, that file -- ``/src/perl/release.sh`` -- has to be modified. Un
 
 The process is now to switch the directory to ``/src/perl/perl-<VERSION>/`` (which is now a Git repository in its own right) and patch the sources until ``make`` passes. Then, those changes need to be committed and to be exported to ``/src/perl/patches/`` using the command ``git format-patch -o /src/perl/patches/ -<NUMBER>`` where ``<NUMBER>`` is the number of commits on top of the initial one.
 
-
+If you encounter an issue, reading information about previous attempts ([issue #61](../issues/61)) may help.
