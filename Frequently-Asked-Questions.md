@@ -1,12 +1,14 @@
 ### [How and when does Git for Windows get released?](How-and-when-does-Git-for-Windows-get-released)
 ### [What is "msysGit", what is "Git for Windows"?](What-is-msysGit,-what-is-Git-for-Windows)
-### [Subversion is too old for `git-svn` to work properly. Can't you guys keep your software up-to-date?](Subversion-is-too-old)
+### [What is this "MSys" thing in "MSysGit"?](What-is-this-MSys-thing-in-MSysGit)
 ### Perl
 * [The 'Perl' version you ship is awfully old!](Perl-is-too-old)
 * [I want to upgrade Perl. How do I do that?](How-to-upgrade-Perl)
 
-### [What is this "MSys" thing in "MSysGit"?](What-is-this-MSys-thing-in-MSysGit)
-### [I want to upgrade Subversion. How do I do that?](I-want-to-upgrade-Subversion.-How-do-I-do-that)
+### Subversion
+* [Subversion is too old for `git-svn` to work properly. Can't you guys keep your software up-to-date?](Subversion-is-too-old)
+* [I want to upgrade Subversion. How do I do that?](I-want-to-upgrade-Subversion.-How-do-I-do-that)
+
 ### [The 'OpenSSH OpenSSL' version you ship is old!](OpenSSH-is-too-old)
 ### [Git cannot create a file/directory with a long path](Git-cannot-create-a-filedirectory-with-a-long-path)
 ### [Git shows my non-ASCII filenames as untracked](Git-shows-my-non-ASCII-filenames-as-untracked)
