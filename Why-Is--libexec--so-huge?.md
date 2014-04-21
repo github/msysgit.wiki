@@ -27,7 +27,7 @@ I would not have a problem, BTW, to maintain these backwards-incompatible change
 
 So let's assume for now that we can get away with completely shunning the support for the dashed form of the builtins. Then the way to actually do it is as follows:
 
-1. if you haven't installed the [net installer](http://code.google.com/p/msysgit/downloads/list?q=net+installer) yet, it is high time to do so now.
+1. if you haven't installed the [net installer](http://msysgit.github.io/#download-msysgit) yet, it is high time to do so now.
 2. make your own fork of https://github.com/msysgit/git on GitHub.
 3. connect your `/git/` to your GitHub repository by calling `cd /git/ && git remote add -f <name> https://github.com/<name>/git`, then make a branch by calling `git checkout -b undash-builtins` and connect it to your fork with `git push --set-upstream <name> HEAD` (where `<name>` is your GitHub account name).
 4. call `git grep git- $(git ls-files \*.c \*.sh \*.perl)` in */git/* to get an idea what code needs changing to support undashing the builtins. Pretty much all of them should be replaced by undashed calls (notable exception: `git-merge-one-file` is passed as a single argument to `git merge-index` in `git-merge-octopus.sh` and `git-merge-resolve.sh`; see the discussion below how to handle that).

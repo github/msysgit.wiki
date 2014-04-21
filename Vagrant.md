@@ -8,7 +8,7 @@
 
 1. Download and install [VirtualBox](https://www.virtualbox.org)
 2. Download and install [Vagrant](https://www.vagrantup.com/)
-3. Install [msysGit](http://code.google.com/p/msysgit/downloads/list?q=installer+hack+on+git)
+3. Install [msysGit](http://msysgit.github.io/#download-msysgit)
 4. Run `vagrant up` in the `/` directory of msysGit
 5. Run `vagrant ssh`
 

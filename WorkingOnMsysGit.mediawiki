@@ -1,6 +1,6 @@
 = Beginning to work with msysGit =
 
-Installation of the basic development environment is done using a handy installer [http://code.google.com/p/msysgit/downloads/list msysGit-netinstall] that will construct the necessary msys tree for you can clone some repositories and even does a build of
+Installation of the basic development environment is done using a handy installer [http://msysgit.github.io/#download-msysgit msysGit-netinstall] that will construct the necessary msys tree for you can clone some repositories and even does a build of
 git so that you know it works.
 
 Once you have run the netinstaller you will have a properly

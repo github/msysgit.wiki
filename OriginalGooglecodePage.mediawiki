@@ -2,9 +2,9 @@
 
 [http://git.or.cz Git] is a powerful distributed Source Code Management tool.
 
-If you just want to use Git to do your version control in Windows, you will need to download [http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git Git for Windows]. There's both an installable and a portable version available. *Note:* Git for Windows is a project run by volunteers, so if you want it to improve, *volunteer*!
+If you just want to use Git to do your version control in Windows, you will need to download [http://msysgit.github.io/#download Git for Windows]. There's both an installable and a portable version available. *Note:* Git for Windows is a project run by volunteers, so if you want it to improve, *volunteer*!
 
-If you want to download and install the complete source code (including C compiler) to start hacking on Git for Windows itself, you will need to install the full development system which is called [http://code.google.com/p/msysgit/downloads/list?can=3&q=hack+on+Git msysGit]. Please read [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit] to get detailed information.
+If you want to download and install the complete source code (including C compiler) to start hacking on Git for Windows itself, you will need to install the full development system which is called [http://msysgit.github.io/#download-msysgit msysGit]. Please read [https://github.com/msysgit/msysgit/wiki/InstallMSysGit install msysGit] to get detailed information.
 
 All featured downloads are also linked from the sidebar on the left.
 

@@ -7,7 +7,7 @@
 It is easy to see the difference: the installers for Git have the prefix ''Git-'', the ''msysGit'' installers have the prefix ''msysGit-''. Another telltale is that the ''msysGit'' installers come in two flavors: ''fullinstall'' and ''netinstall''. Further, ''msysGit'' does not install to ''C:\Program Files'' by default. But ''msysGit'' comes with gcc, the GNU C Compiler.
 = How to install it =
 
-Download the [http://code.google.com/p/msysgit/downloads/list?q=installer+hack+on+git net installer]. Run it. It will download roughly 170MB, including [https://github.com/msysgit/git/ our fork] of [http://git.kernel.org/?p=git/git.git;a=summary upstream Git], and then compile & install it.
+Download the [http://msysgit.github.io/#download-msysgit net installer]. Run it. It will download roughly 170MB, including [https://github.com/msysgit/git/ our fork] of [http://git.kernel.org/?p=git/git.git;a=summary upstream Git], and then compile & install it.
 == Further steps ==
 
 Please see [[WorkingOnMsysGit]].
@@ -15,7 +15,7 @@ Please see [[WorkingOnMsysGit]].
 
 '''Note''': this is not the preferred way, as it does not set up the repositories for msysGit and git, and does not fetch the histories from repo.or.cz. However, some people cannot freely access the internet, not even with an HTTP proxy. If this applies to you, this is the installer we intended for you. In the olden days of this project, it was the only available package, "msysGit", originally not even an installer, but a 48MB zip file!
 
-# Get msysGit-fullinstall from the [http://code.google.com/p/msysgit/downloads/list Download area].
+# Get msysGit-fullinstall from our [http://code.google.com/p/msysgit/downloads/list obsolete Google Code page].
 # Run it, or if you are uncomfortable running executables, get [http://www.7-zip.org/ 7-Zip] and extract it. ''(Sidenote: If you are still stuck with WinZip and its nagging screen, why don't you change? 7-Zip can do everything WinZip can, and more, and it is OpenSource, and there is no nagging screen, and it can compress better, and...)''
 # Extract anywhere you like (although it was only really tested on C:\msysgit\)
 # Go into that directory and double click on '''msys.bat'''
@@ -41,4 +41,4 @@ See also /share/WinGit/HowToRelease.txt
 
 = How to keep up-to-date =
 
-Please refer to [[UpdatingMSysGit]]. 
+Please refer to [[UpdatingMSysGit]].
