@@ -29,19 +29,22 @@ Please note that there are not enough contributors to the msysGit project to off
 See also the [[GetHelp|GetHelp]] page on our Wiki.
 
 
-Testing and reporting bugs is already a really big help, especially when you are ready to help resolve the bugs.
+Testing and reporting bugs is already a really big help, especially when you are ready to help resolve the bugs. Please note, however, that there are a few rules you *need* to follow:
 
 == Issue reporting guidelines ==
 
 * Search the existing open and closed issues. Maybe the bug was already reported?
 * Include the output of git --version and the Windows version. In case the issue might depend on the server include its git version and OS version also.
-* Properly describe your issue. If you spend 30s writing the issue we will certainly not spend more time than that.
+* Properly describe your issue. If you spend 30 seconds writing the report, do expect that others will spend exactly the same amount on trying to resolve it.
 * Include a minimal working example using the codeblock delimiters from Github Markdown.
 * If your issue stems from a particular repository include its URL. If the repository is proprietary try to create a public test repository showing the same issue.
+* Be prepared to test fixes!
+* Be polite. You are asking highly competent software developers for help, for free, so you might want to avoid treating them as if they were a commodity and at your free disposal.
+* For further inspiration, read reports that were resolved successfully, http://stackoverflow.com/questions/how-to-ask and http://whathaveyoutried.com/.
 
 == How to participate ==
 
-Of course, it is even better if you get involved, for example by hacking on mingw.git.
+Of course, it is even better if you get involved, for example by hacking on Git's source code.
 
 Once you have [[InstallMSysGit|installed msysGit]], git will be compiled and the repositories will be fetched, so you are good to go. If you want to get involved have a look at [[Finding-An-Open-Issue-That-Suits-My-Skills|finding an open issue that suits your skills]].
 
