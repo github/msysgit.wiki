@@ -40,6 +40,7 @@ Testing and reporting bugs is already a really big help, especially when you are
 * If your issue stems from a particular repository include its URL. If the repository is proprietary try to create a public test repository showing the same issue.
 * Be prepared to test fixes!
 * Be polite. You are asking highly competent software developers for help, for free, so you might want to avoid treating them as if they were a commodity and at your free disposal.
+* An example for an outstanding report can be found [here](https://github.com/msysgit/msysgit/issues/206#issuecomment-44574988). You may want to imitate the level of detail and time and effort put into that report, to show your appreciation for the help you hope to receive.
 * For further inspiration, read reports that were resolved successfully, http://stackoverflow.com/questions/how-to-ask and http://whathaveyoutried.com/.
 
 == How to participate ==
