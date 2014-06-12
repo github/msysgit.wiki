@@ -24,5 +24,37 @@ GIT_PROVE_OPTS=--timer --jobs 16
 
 With this config in place, running `make test` runs the git tests under the `prove` test reporting aggregator. Once the tests complete, it will produce a simplified report of those tests that failed at the end. Typically, there are one or two failures which we try to investigate, or send a message to the msysGit mailing list mentioning which tests need to be shown some love.
 
-Once the person starting the process (we are very loose on procedures, basically the first person having time, the others realize from "git fetch"ing that the process was started) is reasonably happy with the test suite, he or she makes the packages (using `/share/WinGit/release.sh`, `/share/WinGit/portable-release.sh`, `/share/msysGit/net/release.sh` and `/share/msysGit/full/release.sh`) and uploads them to GoogleCode and sends a message to the msysGit and the Git mailing list.
+Once the person starting the process (we are very loose on procedures, basically the first person having time, the others realize from "git fetch"ing that the process was started) is reasonably happy with the test suite, he or she makes the packages.
+```sh
+cd /
+version=W.X.Y
+git_tag=v$version.msysgit.Z
+msysgit_tag=$version-preview`date +"%Y%m%d"`
+# Tag /git
+git tag -a -m "Git $version" $git_tag
+# Commit the submodules
+git commit -m "Commit submodule in preparation of $version" git doc/git/html src/git-cheetah
+# Inspiration for editing the release notes can be found by studying the log output of the submodules and /
+# For /git one can also try the following snippet which works better with our merging-rebase approach:
+# git log --no-merges  --author-date-order --decorate --date=short --format="%ad %h %s" --abbrev-commit HEAD
+# This shows our non-merge commits in author date order. Every commit after the 
+# date of our last release is new and should be noted in the release notes.
+# The date of our last release can be found with
+# cd /git && git show `git tag  | grep msysgit  | tail -n1`
+# Edit release notes
+wordpad /share/WinGit/ReleaseNotes.rtf
+# Build the GfW installer
+/share/WinGit/release.sh $msysgit_tag
+/share/WinGit/portable-release.sh $msysgit_tag
+/share/msysGit/net/release.sh $msysgit_tag
+git push
+git push origin $msysgit_tag
+cd /git
+git push
+git push origin $git_tag
+# Upload the installers
+# write anouncement mail to msysgit mailing list
+# change download links on msysgit.github.io
+```
+ (using `/share/WinGit/release.sh`, `/share/WinGit/portable-release.sh`, `/share/msysGit/net/release.sh` and `/share/msysGit/full/release.sh`) and uploads them to GoogleCode and sends a message to the msysGit and the Git mailing list.
 
