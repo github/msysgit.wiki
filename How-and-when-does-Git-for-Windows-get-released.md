@@ -53,8 +53,6 @@ cd /git
 git push
 git push origin $git_tag
 # Upload the installers
-# write anouncement mail to msysgit mailing list
+# write anouncement mail to the msysgit mailing list
 # change download links on msysgit.github.io
 ```
- (using `/share/WinGit/release.sh`, `/share/WinGit/portable-release.sh`, `/share/msysGit/net/release.sh` and `/share/msysGit/full/release.sh`) and uploads them to GoogleCode and sends a message to the msysGit and the Git mailing list.
-
