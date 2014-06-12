@@ -34,25 +34,36 @@ msysgit_tag=$version-preview`date +"%Y%m%d"`
 git tag -a -m "Git $version" $git_tag
 # Commit the submodules
 git commit -m "Commit submodule in preparation of $version" git doc/git/html src/git-cheetah
-# Inspiration for editing the release notes can be found by studying the log output of the submodules and /
-# For /git one can also try the following snippet which works better with our merging-rebase approach:
-# git log --no-merges  --author-date-order --decorate --date=short --format="%ad %h %s" --abbrev-commit HEAD
-# This shows our non-merge commits in author date order. Every commit after the 
-# date of our last release is new and should be noted in the release notes.
-# The date of our last release can be found with
-# cd /git && git show `git tag  | grep msysgit  | tail -n1`
-# Edit release notes
+```
+Inspiration for editing the release notes can be found by studying the log output of the submodules and /.
+For /git one can also try the following snippet which works better with our merging-rebase approach:
+```sh
+git log --no-merges  --author-date-order --decorate --date=short --format="%ad %h %s" --abbrev-commit HEAD
+```
+This shows our non-merge commits in author date order. Every commit after the  date of our last release is new and should be noted in the release notes. The date of our last release can be found with
+```sh
+cd /git && git show `git tag  | grep msysgit  | tail -n1`
+```
+Edit release notes
+```sh
 wordpad /share/WinGit/ReleaseNotes.rtf
-# Build the GfW installer
+```
+Build the GfW installer
+```sh
 /share/WinGit/release.sh $msysgit_tag
 /share/WinGit/portable-release.sh $msysgit_tag
 /share/msysGit/net/release.sh $msysgit_tag
+```
+Push everything to the remote (this might differ for maintance branches)
+```sh
 git push
 git push origin $msysgit_tag
 cd /git
 git push
 git push origin $git_tag
-# Upload the installers
-# write anouncement mail to the msysgit mailing list
-# change download links on msysgit.github.io
 ```
+- Upload the installers eiter via webinterface or /bin/upload-to-github.sh
+- Write anouncement mail to the msysgit and git mailing list
+- Change download links on msysgit.github.io
+
+Fetch yourself something nice to drink as you should reward yourself ;-)
