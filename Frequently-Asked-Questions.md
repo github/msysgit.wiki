@@ -15,5 +15,4 @@
 ### [How do I add a certificate to the default set of certificates used by msysgit?](How-do-I-add-a-certificate-to-the-default-set-of-certificates-used-by-msysgit)
 ### [Why am I getting "fatal: Invalid symlink '...'. Function not supported." error when initializing/cloning?](Why-am-I-getting-fatal-Invalid-symlink-....-Function-not-supported.-error-when-initcloneing)
 ### [Why is /libexec/git-core/ so huge?](Why-Is--libexec--so-huge%3F)
-### [Why is /libexec/git-core/ so huge?](Why-Is--libexec--so-huge%3F)
 ### [Silent installation](silent-installation)
