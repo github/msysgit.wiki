@@ -9,7 +9,6 @@
 * [Subversion is too old for `git-svn` to work properly. Can't you guys keep your software up-to-date?](Subversion-is-too-old)
 * [I want to upgrade Subversion. How do I do that?](I-want-to-upgrade-Subversion.-How-do-I-do-that)
 
-### [The 'OpenSSH OpenSSL' version you ship is old!](OpenSSH-is-too-old)
 ### [Git cannot create a file/directory with a long path](Git-cannot-create-a-filedirectory-with-a-long-path)
 ### [Git shows my non-ASCII filenames as untracked](Git-shows-my-non-ASCII-filenames-as-untracked)
 ### [How do I add a certificate to the default set of certificates used by msysgit?](How-do-I-add-a-certificate-to-the-default-set-of-certificates-used-by-msysgit)
