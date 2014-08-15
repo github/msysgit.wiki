@@ -34,8 +34,6 @@ msysgit_tag=$version-preview`date +"%Y%m%d"`
 git tag -a -m "Git $version" $git_tag
 # Commit the submodules
 git commit -m "Commit submodule in preparation of $version" git doc/git/html src/git-cheetah
-# Tag /
-git tag -m "Git For Windows $msysgit_tag" Git-$msysgit_tag
 ```
 Inspiration for editing the release notes can be found by studying the log output of the submodules and /.
 For /git one can also try the following snippet which works better with our merging-rebase approach:
