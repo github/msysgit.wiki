@@ -20,3 +20,4 @@ As an alternative, or if you don't have a repo yet, you can use (please change t
 C:\YOUR_LOCAL_REPO\> set LANG="en_GB"
 C:\YOUR_LOCAL_REPO\> "C:\Program Files (x86)\Git\bin\wish.exe" "C:\Program Files (x86)\Git\libexec\git-core\git-gui"
 ```
+Be aware that some non-English localizations, such as German, even translate git commands such as 'pull' or 'fetch'. 
