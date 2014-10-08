@@ -1,12 +1,12 @@
 Git-GUI does not allow you to set the language from within the application but tries to pick up the default language of your operating system.
 
-## Trouble shooting
+## Troubleshooting
 
 If the default language is not the desired language, or if it picks up the wrong language (see [Issue #255](https://github.com/msysgit/msysgit/issues/255)), the language can be changed by setting an environment variable: `LANG="en_GB"` (or whatever the desired language is).
 
-If you don't want to set the environment variable globally, you one create a script or batch file.
-Alternatively, one can set the variable in the shell.
-For example on Windows, open a Command Prompt (`gitk.cmd` doesn't work in the git-bash) and type:
+If you don't want to set the environment variable globally, you can create a script or batch file.
+Alternatively, you can set the variable in the shell.
+For example, on Windows, open a Command Prompt (`gitk.cmd` doesn't work in the git-bash) and type:
 
 ```
 C:\YOUR_LOCAL_REPO\> set LANG="en_GB"
