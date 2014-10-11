@@ -1,3 +1,4 @@
+### [What is the relationship between *msysGit* and *Git for Windows*, i.e. between https://github.com/msysgit/ and https://github.com/git-for-windows/?](Relationship-to-Git-for-Windows)
 ### [How and when does Git for Windows get released?](How-and-when-does-Git-for-Windows-get-released)
 ### [What is "msysGit", what is "Git for Windows"?](What-is-msysGit,-what-is-Git-for-Windows)
 ### [What is this "MSys" thing in "MSysGit"?](What-is-this-MSys-thing-in-MSysGit)
