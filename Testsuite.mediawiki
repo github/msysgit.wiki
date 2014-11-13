@@ -29,6 +29,26 @@ after the test failure. E.g.
 
  cd t && ./t0000-basic.sh -i -v
 
+The <code>-i</code> option will make the test stop as soon as an individual test failed, and the <code>-v</code> will show the output of the individual commands performed in the test.
+
+It is often also helpful to see the exact invocations of the launched commands:
+
+ sh -x t0000-basic.sh -i -v
+
+Bash's <code>-x</code> option echoes the command-line of the commands just before they are called.
+
+You can ask Git itself to echo the command-line with which it was called, by setting the environment variable <code>GIT_TRACE=1</code>. Note that this only echoes the command-line when '''Git''' was called, but that it also echoes the command-line when Git calls itself, e.g. when <code>git merge</code> calls <code>git merge-recursive</code>. Therefore, it can make sense to use both <code>GIT_TRACE</code> '''and''' <code>-x</code>:
+
+ GIT_TRACE=1 sh -x t0000-basic.sh -i -v
+
+Finally, as the output can become really unwieldy, it makes sense to redirect the output, either into the pager (if you know how to drive <code>less</code> e.g. to search for a specific regular expression) or into a file:
+
+ GIT_TRACE=1 sh -x t0000-basic.sh -i -v 2>&1 | less
+
+or
+
+ GIT_TRACE=1 sh -x t0000-basic.sh -i -v 2>&1 | tee output.txt
+
 === Have a look at the README ===
 
 In the t/ subdirectory of git is a [https://raw.github.com/msysgit/git/master/t/README README] with much more descriptions of
