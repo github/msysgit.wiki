@@ -14,6 +14,8 @@
 
 Note that the prompt shows that the current directory in the ssh session inside the virtual machine is `/vagrant/git` and that the files in that directory are suspiciously identical to the `/git/` directory in your msysGit installation. This is not by accident. In fact, the `/vagrant/` directory inside the virtual machine *is* the `/` directory of the hosting msysGit.
 
+To compile and install Git, you will have to run `make clean` first because *msysGit* will have built *Windows* binaries in the same directory (when we will need *Linux* binaries inside the virtual machine started by Vagrant). After calling `make install` and `export PATH=$HOME/bin:$PATH` you will be able to run the Git version built from the source files in `/vagrant/git/`. 
+
 # Why?
 
 Git was invented to work with Linux. Over the years, it has become more and more platform-independent, but still support for Linux outshines support for every other platform, including Windows. Therefore it is preferable under certain circumstances to run Git inside Linux in a virtual machine, for example
