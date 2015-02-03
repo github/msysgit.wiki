@@ -12,6 +12,16 @@ Git often executes subcommands, hence it is possible that you run a certain Git 
 GIT_TRACE=1 git stash
 ```
 
+# Redirecting output to a file
+
+Sometimes the output is too verbose – or the command-line window flashes and closes too quickly to read – to make direct diagnosing of the output practical. In this case, simply redirect the entire output of the Bash to a file, like so:
+
+```bash
+exec > "$HOME"/Desktop/debug.txt 2>&1
+```
+
+After diagnosing the problem, you *will* want to remove the redirection, otherwise you will not be able to interact normally with the Bash.
+
 # Enable the filesystem cache
 
 Windows' filesystem layer is inherently different from Linux' (for which Git's filesystem access is optimized). As a workaround, Git for Windows offers a filesystem cache which accelerates operations in many cases, after an initial "warm-up". You can activate the filesystem cache per-repository:
