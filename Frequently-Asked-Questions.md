@@ -15,6 +15,7 @@
 ### [How do I add a certificate to the default set of certificates used by msysgit?](How-do-I-add-a-certificate-to-the-default-set-of-certificates-used-by-msysgit)
 ### [I can't checkout a repository due to illegal file/directory names](enforce-windows-compatible-names)
 ### [Why am I getting "fatal: Invalid symlink '...'. Function not supported." error when initializing/cloning?](Why-am-I-getting-fatal-Invalid-symlink-....-Function-not-supported.-error-when-initcloneing)
+### [Why does GIT take so long to connect to my localhost proxy server?](Git-and-Proxy-Servers)
 ### [Why is /libexec/git-core/ so huge?](Why-Is--libexec--so-huge%3F)
 ### [Silent Installation](Silent-Installation)
 ### [Language Settings](Language-Settings)
