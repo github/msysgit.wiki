@@ -31,7 +31,9 @@ version=W.X.Y
 git_tag=v$version.msysgit.Z
 msysgit_tag=$version-preview`date +"%Y%m%d"`
 # Tag /git
-git tag -a -m "Git $version" $git_tag
+git tag -a -m "Git $version" $git_tag git
+# Tag /
+git tag -a -m "Git for Windows $msysgit_tag" Git-$msysgit_tag
 # Commit the submodules
 git commit -m "Commit submodule in preparation of $version" git doc/git/html src/git-cheetah
 ```
