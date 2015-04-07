@@ -9,8 +9,9 @@ Historically, Git on Windows was [officially](http://git.kernel.org/?p=git/git.g
 To make the milky 'soup' of project names more clear:
 * *msysGit* - is the name of this project, a *build environment* to develop (i.e. *not* to use) Git for Windows, which releases the  official binaries
 * *MinGW* - is a minimalist development environment for native Microsoft Windows applications (think: GCC to compile native Win32 applications).
-* *MSYS* - is a Bourne Shell command line interpreter system, is used by MinGW (and others), was forked _in the past_ from Cygwin (think: a minimal POSIX emulation layer on top of the Win32 API)
+* *MSYS* - is a minimal POSIX emulation layer providing a Bourne Shell command line interpreter system. It is used by the MinGW project (and others), was forked _in the past_ from Cygwin (think: a minimal POSIX emulation layer on top of the Win32 API)
 * *Cygwin* - a Linux like environment, which was used in the past to build Git for Windows, nowadays has no relation to msysGit
+* *MSys2* - is another fork of Cygwin with the same idea as MSYS, but it is kept up-to-date with Cygwin and it comes with a package management system called *Pacman* (calling `pacman -Syu` will update all of the installed packages to their newest versions). MSys2 is the basis for the upcoming [successor of msysGit](https://git-for-windows.github.io/).
 
 More information:
 
