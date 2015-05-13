@@ -48,7 +48,7 @@ Testing and reporting bugs is already a really big help, especially when you are
 
 Of course, it is even better if you get involved, for example by hacking on Git's source code.
 
-Once you have [[InstallMSysGit|installed msysGit]], git will be compiled and the repositories will be fetched, so you are good to go. If you want to get involved have a look at [[Finding-An-Open-Issue-That-Suits-My-Skills|finding an open issue that suits your skills]].
+Once you have [[installed msysGit|InstallMSysGit]], git will be compiled and the repositories will be fetched, so you are good to go. If you want to get involved have a look at [[finding an open issue that suits your skills|Finding-An-Open-Issue-That-Suits-My-Skills]].
 
 You may want to setup Eclipse as your IDE: [[How-To-Use-Eclipse-For-Coding-MsysGit|How To Use Eclipse For Coding MsysGit]]
 
