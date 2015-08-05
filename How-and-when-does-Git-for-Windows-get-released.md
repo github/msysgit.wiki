@@ -54,7 +54,7 @@ Build the GfW installer
 /share/WinGit/portable-release.sh $msysgit_tag
 /share/msysGit/net/release.sh $msysgit_tag
 ```
-Push everything to the remote (this might differ for maintance branches)
+Push everything to the remote (this might differ for maintenance branches)
 ```sh
 git push
 git push origin $msysgit_tag
@@ -62,8 +62,8 @@ cd /git
 git push
 git push origin $git_tag
 ```
-- Upload the installers eiter via webinterface or /bin/upload-to-github.sh
-- Write anouncement mail to the msysgit and git mailing list
+- Upload the installers either via webinterface or /bin/upload-to-github.sh
+- Write announcement mail to the msysgit and git mailing list
 - Change download links on msysgit.github.io
 
 Fetch yourself something nice to drink as you should reward yourself ;-)
