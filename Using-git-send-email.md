@@ -1,3 +1,7 @@
+# **This information is out-of-date**
+
+**Since the release of Git for Windows 2.x, this information is no longer relevant, as Git for Windows 2.x does include SSL.pm (but not MSMTP), meaning that there's nothing Windows specific about setting up git-send-email any more. The information might still be valid for people who does not run Git for Windows 2.x, so the rest of the page is left here for reference.**
+
 ## Introduction
 
 When submitting patches to git and/or msysgit, the preferred method is to inline the patch into an e-mail to the mailing list. This can be done through the send-email tool that comes with git.
