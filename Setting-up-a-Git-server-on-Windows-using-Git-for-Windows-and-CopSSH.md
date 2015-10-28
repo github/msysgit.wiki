@@ -27,23 +27,23 @@
 
 5. Activate all the Windows users under the CopSSH "01. Activate a User" option.  Untick the "Create link to user's real home directory" option when doing so.  Create new public and private keys if you don't have keys already.
 
-6. If you already have private and public keys, copy them to the ...Program Files\ICW\home\\{username} folder and call them {username}.key and {username}.key.pub.  Also copy the public key to ...ICW\home\\{username}\\.ssh\ and rename it to "authorized_keys".
+6. If you already have private and public keys, copy them to the `...Program Files\ICW\home\{username}` folder and call them `{username}.key` and `{username}.key.pub`.  Also copy the public key to `...ICW\home\{username}\.ssh\` and rename it to `authorized_keys`.
 
-7. Create your Git repositories (git init --bare ...) and make sure that you grant appropriate access rights to the repository folders for all users created in step 4.  (If a user does not have write access to the repository folder then an attempt to push to the repository will fail.)
+7. Create your Git repositories (`git init --bare ...`), and make sure that you grant appropriate access rights to the repository folders for all users created in step 4.  (If a user does not have write access to the repository folder, then an attempt to push to the repository will fail.)
 
 8. If you need remote access to the server, forward the SSH protocol (port 22, UDP and TCP) from your router to the server.
 
-9. Reboot the server so the changes to the Path environment variable can take effect.
+9. Reboot the server so the changes to the `Path` environment variable can take effect.
 
 ### On the workstation:
 
-10. Copy the private key generated in step 5 (or the one you used in step 6) to the .ssh subfolder in your user profile (typically c:\Users\Administrator\\.ssh) and rename it to "id_rsa".
+10. Copy the private key generated in step 5 (or the one you used in step 6) to the `.ssh` subfolder in your user profile (typically `C:\Users\Administrator\.ssh`), and rename it to `id_rsa`.
 
-11. If you've generated the private key with a passphrase and you wish to remove it, run "ssh-keygen -p" in a command prompt and specify a blank new passphrase.  If you don't remove the passphrase you will be prompted for the password every time you interact with the server.
+11. If you've generated the private key with a passphrase and you wish to remove it, run `ssh-keygen -p` in a command prompt, and specify a blank new passphrase.  If you don't remove the passphrase, you will be prompted for the password every time you interact with the server.
 
 12. If you're using TortoiseGit, remember to specify in the installer that you're using OpenSSH.
 
-13. To check out a repository: git clone {username}@{servername}:{repodriveletter}:/{repopath}
+13. To check out a repository: `git clone {username}@{servername}:{repodriveletter}:/{repopath}`
 
 ### See Also
 
