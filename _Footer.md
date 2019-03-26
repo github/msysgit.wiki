@@ -1,0 +1,1 @@
+https://github.com/github/msysgit.wiki.git
